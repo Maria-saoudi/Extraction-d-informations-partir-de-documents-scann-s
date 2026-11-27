@@ -1,0 +1,1490 @@
+﻿invoice_number,date,seller_name,client_name,total_ttc,tva,sous_total_ht
+17045625,11/01/2017,Bass-Petersen,Davidson-Martinez,31.06,3.11,27.95
+61356291,09/06/2012,"Chapman, Kim and Green",Rodriguez-Stevens,212.09,21.21,190.88
+49565075,10/28/2019,Kane-Morgan,Garcia Inc,96.73,9.67,87.06
+95611677,07/19/2016,Franco Group,Johnson Group,1054.1,105.41,948.69
+49822251,02/21/2015,House Group,Espinoza LLC,272.73,27.27,245.46
+26020078,11/19/2019,"Johnson, Coleman and Mccarthy","Ochoa, Crane and Johnston",116.52,11.65,104.87
+34069390,05/09/2016,Benton PLC,"Fuller, Thomas and Green",3884.47,388.45,3496.02
+42485588,03/15/2012,Zuniga and Sons,Knight-Brown,216.01,21.6,194.41
+72794429,03/15/2021,"Navarro, Nguyen and Peters",Frost PLC,285.98,28.6,257.38
+94689364,01/12/2015,"Schwartz, Flynn and Jackson",Wilson PLC,37153.67,3715.37,33438.3
+62416513,05/05/2013,Eaton LLC,Miller-Campbell,377.95,37.8,340.15
+48402876,02/06/2020,Stone-Ruiz,Chapman-Pineda,916.21,91.62,824.59
+55043266,03/15/2012,Barnes Inc,Smith; Payne and Vargas,676.46,67.65,608.81
+11158119,03/23/2019,Moore Ltd,Graham-Shepherd,131.98,13.2,118.78
+48142412,02/02/2014,Ramirez-Nunez,"Park, Sullivan and Bernard",34222.84,3422.28,30800.56
+65321852,04/11/2021,"Kaufman, Cooper and Young",Wells-Carlson,214.24,21.42,192.82
+53695084,10/25/2015,"Diaz, Warren and Carter","Black, Smith and Bass",2012.51,201.25,1811.26
+86268868,03/30/2012,Harrison and Sons,"Adams, Holmes and Cruz",36946.22,3694.62,33251.6
+65851875,05/06/2021,"Glover, Harvey and Davis",Perez Group,55.66,5.57,50.09
+39280409,07/06/2014,Davis PLC,Bailey-Harris,1767.38,176.74,1590.64
+57262990,11/25/2016,George-Roberts,Rivera Inc,27.13,2.71,24.42
+87278875,07/06/2019,Jackson-Martinez,"Foster, Travis and Harris",75.61,7.56,68.05
+49089384,08/17/2014,Pruitt Inc,Glover and Sons,51803.01,5180.3,46622.71
+15203117,05/10/2019,"Gutierrez, Shah and Davis","Howell, Bryant and Martinez",25.52,2.55,22.97
+53737787,12/08/2011,Levy-Vargas,Kelly-Herring,205.5,20.55,184.95
+16220332,05/15/2017,Lawson and Sons,Mosley LLC,69138.73,6913.87,62224.86
+10080932,05/30/2021,Young-Proctor,"Gallagher, Welch and Campbell",1430.92,143.09,1287.83
+76999802,07/14/2020,"Nolan, Williams and Roach",Dixon; Hall and Payne,81661.14,8166.11,73495.03
+88659425,10/15/2016,Vance-Scott,Moore-Pierce,567.27,56.73,510.54
+61619303,09/20/2013,"Glenn, Roberts and Cochran",Burgess  Evans and Moreno,1057.33,105.73,951.6
+83326872,10/12/2019,"Brown, Santos and Peters",Fisher-Mendez,3565.99,356.6,3209.39
+56514066,05/14/2014,"Snyder, Williams and Walter",Keller Inc,49.38,4.94,44.44
+47743201,07/23/2015,Carpenter-Johnston,Greene-Dean,51.4,5.14,46.26
+74322107,02/02/2016,Davis-Obrien,Taylor Ltd,68.16,6.82,61.34
+45072501,04/29/2017,"Spears, Valdez and Perez",Sanford-Huffman,159.74,15.97,143.77
+33931957,12/17/2015,Rojas-Cook,Cohen LLC,27.5,2.75,24.75
+74474655,01/03/2015,Hunt Group,"Rogers, Parks and Hall",119.23,11.92,107.31
+70372519,05/01/2013,"Williamson, Murphy and Winters","Brown, Rodriguez and Lopez",3465.0,346.5,3118.5
+95592218,03/09/2017,Ortega-King,Galloway. Robinson and Rice,20.34,2.03,18.31
+94133236,12/12/2019,Parker Inc,Jefferson Group,114385.48,11438.55,102946.93
+33652903,05/19/2014,"Li, Briggs and Jones",Stewart and Sons,283.35,28.34,255.01
+51686132,06/27/2015,Stephens PLC,White-,1523.85,152.38,1371.47
+99988020,07/03/2013,Foster Ltd,Harvey-Palmer,4989.95,499.0,4490.95
+38829380,12/25/2017,Cook LLC,"Meza, Griffin and Powell",18710.63,1871.06,16839.57
+68868961,03/06/2014,Anderson Group,Gray LLC,4360.95,436.1,3924.85
+90265578,12/29/2017,Cabrera-Thompson,Martin-Morgan,1095.24,109.52,985.72
+49923258,10/26/2011,Watson LLC,Roth-Smith,1182.5,118.25,1064.25
+78566408,03/18/2016,Clark PLC,Adams and Sons,228.68,22.87,205.81
+97802815,02/27/2013,"Mcbride, Lowe and Robinson",Bolton-Jackson,560.99,56.1,504.89
+95707254,07/20/2020,"Cobb, Allen and Diaz","Carr, Odom and Jones",302.58,30.26,272.32
+67182330,06/05/2014,Eaton; Thomas and Harrington,Wright-Johnson,405.67,40.57,365.1
+72346654,10/25/2015,Malone-Lopez,Perez Group,7433.21,743.32,6689.89
+89538216,09/09/2018,"Boyd, Franklin and Santos",Boyer-Jackson,1682.77,168.28,1514.49
+60178633,12/25/2013,Mendoza Group,"Elliott, Kelly and Warren",131.94,13.19,118.75
+65744802,03/30/2012,Barnes and Porter,Bates and Sons,52.8,5.28,47.52
+76671573,04/08/2012,Benson LLC,"Smith, Landry and Ruiz",10.76,1.08,9.68
+49656852,08/28/2016,Ross and Sons,"Wall, Gonzalez and Armstrong",52466.15,5246.62,47219.53
+46775557,04/05/2019,Roberts  Smith and Rogers,Rose Ltd,80.28,8.03,72.25
+23876575,07/11/2016,"Alexander, Hensley and Watson","Simpson, Barton and Barnes",3766.06,376.61,3389.45
+97159829,09/18/2015,Bradley-Andrade,Castro PLC,978.12,97.81,880.31
+89379798,03/20/2020,Winters Inc,Williams PLC,31778.89,3177.89,28601.0
+12456262,02/22/2012,Williams and Sons,Medina-Kennedy,58667.76,5866.78,52800.98
+20297202,04/28/2018,"Sutton, Davis and Murray","Mitchell, Fletcher and Smith",19.67,1.97,17.7
+40703934,03/10/2016,Morales LLC,Moore-Miller,239.23,23.92,215.31
+12877828,01/28/2017,"Perez, Bell and Smith",Woods Ltd,402.99,40.3,362.69
+20850516,07/10/2017,Carney-Rogers,"Duncan, Mendoza and Mitchell",195.31,19.53,175.78
+24467788,12/09/2016,"Owen, Peterson and Parsons",Rodriguez-Anderson,1138.5,113.85,1024.65
+23436462,03/06/2012,"Franklin, Wilson and Moore","Rivera, Cruz and Lane",38879.73,3887.97,34991.76
+34911755,01/30/2019,"Graham, Floyd and Johnson","Martin, Russo and Gaines",199.2,19.92,179.28
+13194726,05/29/2021,Hopkins and Sons,Sims PLC,640.12,64.01,576.11
+75703845,05/20/2019,Williams-Brown,"Aguilar, Brown and",2825.87,282.59,2543.28
+33137636,07/20/2015,Mckenzie PLC,Schultz PLC,300.0,30.0,270.0
+65937088,07/14/2011,"Wall, Lester and Curtis","Barnes, Davis and Daniel",1133.58,113.36,1020.22
+93411242,01/07/2017,Harrison-Harris,Smith-Hill,7876.78,787.68,7089.1
+78985014,10/21/2020,"Gibson, Bradley and Jackson",Dickson LLC,12074.79,1207.48,10867.31
+25342867,01/10/2015,Scott LLC,"Brown, Miller and Wise",237.49,23.75,213.74
+96856159,06/12/2014,Bradford and Sons,Sellers PLC,703.96,70.4,633.56
+26248685,05/26/2018,Baker Inc,"Mitchell, Hill and Strickland",309.1,30.91,278.19
+41887406,03/24/2014,Peterson-Branch,Wagner Ltd,5312.84,531.28,4781.56
+24344887,02/20/2020,Cook Group,Mercado-Nelson,60.89,6.09,54.8
+24902792,02/27/2015,"Shields, Webb and Williams",Morrow; Heath and Gonzales,20871.27,2087.13,18784.14
+37292788,07/12/2013,Bennett-Sanchez,Riley-Miller,120.51,12.05,108.46
+68357221,09/26/2013,Wilson Group,Edwards-Morris,13.75,1.38,12.37
+84422507,12/08/2019,Shelton Inc,"Watson, White and Lawrence",5274.36,527.44,4746.92
+14964142,12/23/2013,Lewis and Sons,Dixon-Wall,4.98,0.5,4.48
+12830936,04/27/2021,Johnson LLC,"Smith, Anderson and Ward",5936.86,593.69,5343.17
+56323869,04/24/2015,Weeks-Taylor,"Lopez, Bailey and White",31.02,3.1,27.92
+68043569,09/09/2011,"Schultz, Lopez and Smith",David-Rhodes,969.8,96.98,872.82
+88408888,06/02/2012,"Burns, Hall and Lopez","Baldwin, Johnson and Jenkins",650.67,65.07,585.6
+11724045,04/09/2019,"Swanson, Garza and Snyder",Alvarado-Patel,1100.73,110.07,990.66
+62517865,06/02/2015,Trujillo-Hunt,Lee and Sons,9.35,0.94,8.41
+32656405,10/25/2013,Mcdonald and Sons,"James, Johnson and Adkins",882.05,88.2,793.85
+52557179,08/22/2012,Serrano-Jones,Gonzalez-Ross,41027.47,4102.75,36924.72
+80150256,07/24/2017,"Jenkins, Green and Strickland",Perkins PLC,104.85,10.48,94.37
+59540671,09/23/2012,"Williams, Merritt and Hodge","Garcia, Wheeler and Johnston",159.8,15.98,143.82
+80930562,08/14/2012,Harvey-Bell,Vazquez Inc,1935.8,193.58,1742.22
+85817513,10/16/2018,"Jennings, Perkins and Young",Alexander-Conrad,104.45,10.45,94.0
+26675003,10/24/2012,Wright-Lucas,Hayes Inc,177.76,17.78,159.98
+79616362,01/13/2021,"Rosales,",and Ingram,3796.8,379.68,3417.12
+92651511,01/18/2015,Jones Inc,Macdonald Ltd,13986.35,1398.64,12587.71
+92751876,02/14/2013,"Mccormick, Sparks and Walsh",Welch Ltd,193.56,19.36,174.2
+87970852,05/16/2018,Harvey-Rivas,Trujillo PLC,335.04,33.5,301.54
+53489259,04/03/2013,Palmer PLC,Chavez-Marquez,1509.64,150.96,1358.68
+94885760,08/22/2012,"Crawford, Acosta and Solomon",Chen-Ortega,60.85,6.09,54.76
+17695664,02/27/2015,"Daniel, Maxwell and Marshall",Clay-Johnson,229.17,22.92,206.25
+90446683,02/11/2016,Chang-Cooper,Peterson-Long,216.67,21.67,195.0
+52013651,01/11/2017,"Robinson, Thompson and Robinson",Taylor PLC,72423.87,7242.39,65181.48
+29470022,02/17/2019,Sanchez Group,Estrada-Vasquez,576.51,57.65,518.86
+21722776,11/05/2019,Montgomery Ltd,Williams-Foster,2188.73,218.87,1969.86
+28610769,06/19/2017,Martin Inc,Eaton Ltd,2172.39,217.24,1955.15
+79637771,09/26/2011,Stevens-Compton,Tran PLC,55378.76,5537.88,49840.88
+22553110,07/26/2011,Evans-Nelson,Black LLC,44630.49,4463.05,40167.44
+67095041,12/14/2018,"Wade, Scott and Glover","Bernard, Welch and Freeman",87.96,8.8,79.16
+33691533,07/25/2014,Fowler-Griffin,Scott-Garcia,3619.5,361.95,3257.55
+52574707,04/12/2019,"Martin, Johnson and Delgado",Williams-Lewis,720.57,72.06,648.51
+53339803,09/11/2018,Evans LLC,"Ball, Smith and Rhodes",16830.0,1683.0,15147.0
+23128566,08/27/2020,Wells-Allen,Martinez-Silva,135.62,13.56,122.06
+13110923,12/21/2013,"Cruz, Meyer and Quinn","Hodges, Lang and Thompson",30588.8,3058.88,27529.92
+66045137,08/09/2016,Kelly Ltd,"Lopez, Chapman and Gonzalez",320.94,32.09,288.85
+86561552,03/09/2018,Williams Group,Taylor-Howard,3305.18,330.52,2974.66
+40725651,06/15/2015,Vincent-Smith,French-Cooper,32042.55,3204.26,28838.29
+66537515,11/25/2018,Lucas-Bright,Morris-Trujillo,1658.25,165.83,1492.42
+28661957,04/07/2013,"Stevenson, Hicks and Bowman","Harris, Walker and Lopez",328.79,32.88,295.91
+17548173,10/20/2012,Shaw and Sons,"Conrad, Smith and Watkins",1408.94,140.89,1268.05
+48239873,09/19/2016,Taylor-Robertson,Briggs Inc,97.52,9.75,87.77
+16581981,07/26/2016,Barber LLC,"Case, Wagner and Johnson",222.58,22.26,200.32
+22323078,05/11/2016,Lopez PLC,Hernandez LLC,131.92,13.19,118.73
+27188556,03/10/2019,Hicks and Sons,Washington and Sons,18604.53,1860.45,16744.08
+71963176,01/31/2019,"Brown, Grant and Young",Stewart Ltd,142.11,14.21,127.9
+22537855,07/03/2013,"Barton, Garcia and Richards","Wilson, Wagner and Newman",10559.0,1055.9,9503.1
+41997527,02/02/2021,"Hernandez, Guzman and Lopez",Cox LLC,78.5,7.85,70.65
+99053443,06/04/2019,"Chavez, Morton and Gonzales","Walters, Cantu and Duran",229.79,22.98,206.81
+87433420,04/26/2015,"James, Becker and Walters",Rios PLC,698.91,69.89,629.02
+81153047,12/12/2020,"White, Watkins and Barton","Sparks, Wang and West",203.19,20.32,182.87
+93356118,06/14/2013,Simon-Colon,"Robinson, Cannon and",1751.25,175.12,1576.13
+64218159,11/09/2013,Price-Bishop,Mata,64.67,6.47,58.2
+78190005,01/09/2016,"Simmons, Jones and Jones",Medina and Sons,1250.0,125.0,1125.0
+29333870,03/06/2021,Watson-Harris,Castillo-Obrien,10.99,1.1,9.89
+48757480,02/28/2021,"Murray, Deleon and Larson","Hogan, House and Braun",270.28,27.03,243.25
+19832522,09/27/2016,Cunningham-Richmond,"Parks, Hardin and Hines",76.91,7.69,69.22
+70646996,12/04/2018,Love,Smith and Harris,97.33,9.73,87.6
+78984257,10/20/2019,"Hernandez, Brown and Rodriguez",Petersen-Best,30468.27,3046.83,27421.44
+84408619,08/19/2019,Johnston and Sons,Chang-Doyle,5687.3,568.73,5118.57
+93769983,06/01/2019,"Brown, King and Henry","Jones, Swanson and Smith",28940.34,2894.03,26046.31
+52721574,04/13/2019,Young-Wilkinson,Robertson Inc,5224.97,522.5,4702.47
+65428348,07/27/2017,Perez Ltd,Diaz LLC,672.08,67.21,604.87
+20527132,04/16/2018,Smith-Flores,"Roberts, Wilson and Galloway",1208.85,120.88,1087.97
+57114004,03/20/2012,Parker-Gonzalez,"Gardner ,",14.82,1.48,13.34
+35494837,04/02/2019,Smith-Peterson,Cabrera Ltd,95.98,9.6,86.38
+76588527,11/21/2018,Oliver and Sons,Kirby-Charles,747.96,74.8,673.16
+85736423,10/06/2019,"Mcdowell, Marsh and Hall",Flynn-Anderson,1960.82,196.08,1764.74
+50368630,10/08/2018,"Dominguez, Hunt and Garcia","Knight, Contreras and Roberts",36623.38,3662.34,32961.04
+16575103,07/03/2016,Sheppard-Mendez,Charles-Garner,280.5,28.05,252.45
+84404809,09/11/2011,Tucker-Wilson,Bishop-Taylor,123.09,12.31,110.78
+14941401,07/28/2020,Harris-Jones,"Oconnor,",605.0,60.5,544.5
+95434324,10/16/2017,Gross-Aguilar,Wood-Mccarty,1026.7,102.67,924.03
+77658002,01/21/2014,"Mckenzie, Clay and Campos",Espinoza LLC,323.14,32.31,290.83
+40345107,04/02/2013,Thomas-Mitchell,Roberts-Wolfe,175.3,17.53,157.77
+77725914,09/01/2018,"Sims, Salinas and Tanner","Coleman, Mccoy and Cooper",893.82,89.38,804.44
+56014042,10/01/2014,Nichols-Barajas,Mckay PLC,65.45,6.55,58.9
+39190235,02/18/2019,"Rich, White and Ryan","Mitchell, Knight and Hale",2506.78,250.68,2256.1
+43453121,03/24/2021,Wise and Sons,"Moran, Taylor and Myers",201.06,20.11,180.95
+53989435,11/29/2013,Kennedy PLC,Ramirez and Sons,18454.56,1845.46,16609.1
+38996645,02/16/2015,Barnett-Hughes,Orr-Morales,302.39,30.24,272.15
+27484701,11/16/2017,Stevens. Wright and Wright,Galloway PLC,6220.32,622.03,5598.29
+26838088,05/16/2017,Montoya PLC,Moss Inc,178.65,17.87,160.78
+15685761,05/15/2017,Clark Ltd,Cunningham-Williams,14.82,1.48,13.34
+28753573,07/28/2012,Reynolds PLC,"Gordon, Crawford and Jacobs",65.97,6.6,59.37
+96452603,03/12/2016,Summers-Bradley,Ochoa and Sons,458.96,45.9,413.06
+55236311,10/21/2017,Hill PLC,Ward-Lindsey,139.66,13.97,125.69
+38794127,03/11/2013,Cohen Ltd,Byrd-George,345.74,34.57,311.17
+37535203,07/13/2015,Garcia-Burton,Miranda-Nielsen,475.75,47.58,428.17
+11764566,06/01/2018,"Bernard, Lang and Guerra",Arnold Group,97.75,9.78,87.97
+79434652,06/22/2013,Ware Group,Keller Inc,231.12,23.11,208.01
+29494035,04/09/2016,Diaz and Montes,Kim-Mueller,2188.91,218.89,1970.02
+15665127,11/03/2020,Greene Ltd,"Cruz, Martinez and Jones",2345.76,234.58,2111.18
+39338291,03/07/2017,Mcdonald LLC,Carey PLC,275.0,27.5,247.5
+51661013,05/11/2021,Rivas PLC,Walker PLC,198.0,19.8,178.2
+97511742,04/07/2016,Decker PLC,Boyle Ltd,4310.93,431.09,3879.84
+10541959,02/19/2017,Alvarez-Woods,Smith-Haynes,28.75,2.88,25.87
+74782862,02/17/2012,White Group,Chavez. Harrell and Parker,1665.4,166.54,1498.86
+60400209,10/02/2017,White PLC,Elliott-Cole,257.19,25.72,231.47
+38166771,08/09/2018,"Long, Mcclain and Harmon",Henry Ltd,51.7,5.17,46.53
+62312762,03/08/2019,Lambert-Murphy,Dalton-Pope,1080.08,108.01,972.07
+79917076,05/13/2021,"Green, Oliver and Smith","Davenport, Cooper and Clayton",15488.29,1548.83,13939.46
+35050964,11/18/2011,Soto-Carson,"Wong, Le and Hall",664.02,66.4,597.62
+84663031,08/02/2020,Curtis Group,Berry-Barnes,126.08,12.61,113.47
+79128264,12/31/2014,Rivera-Thompson,"Pearson, Gibbs and Ayala",382.98,38.3,344.68
+35034639,03/12/2015,"Jones, Bryant and Ball",Jenkins Inc,109.98,11.0,98.98
+67583819,06/01/2012,Gibson Ltd,Gomez-Martinez,978.64,97.86,880.78
+67411769,01/13/2013,Colon and Sons,Estes-Ferguson,341.63,34.16,307.47
+77256632,05/05/2013,Cox-Ortega,Giles Inc,15.36,1.54,13.82
+90253965,05/23/2013,Rios-Ramirez,"Tate, Scott and Kennedy",26677.2,2667.72,24009.48
+95635623,08/11/2019,"Jones, English and Perry",Diaz Ltd,397.51,39.75,357.76
+35977350,04/01/2016,Richardson PLC,Alvarado and Sons,1497.9,149.79,1348.11
+18001573,12/30/2012,Mcgrath-Ruiz,Chavez. Burke and Jones,111.07,11.11,99.96
+33385243,09/25/2013,Coffey-Smith,"Russo, Fernandez and",2900.15,290.02,2610.13
+83347787,06/05/2013,"Williams, Coleman and Parrish",Lyons-Manning,557.85,55.79,502.06
+68298216,07/16/2011,Murphy PLC,"Smith, Le and Johnson",391.55,39.16,352.39
+89042780,10/16/2015,"Henderson, Brown and Carson","Brown, Dodson and Weaver",2099.82,209.98,1889.84
+61660848,05/30/2019,"Gardner , Tucker and Martinez",Robbins Group,26.53,2.65,23.88
+83087418,08/21/2019,"Perez, Hurst and Martinez","Kemp, Barber and Hanson",48416.63,4841.66,43574.97
+68864619,01/16/2015,Holt-Mooney,"Daniel, Sutton and Stevens",9.0,0.9,8.1
+82869381,09/16/2016,King-Lawrence,James-Jones,897.98,89.8,808.18
+12335640,12/31/2018,Curry Inc,Tapia Inc,387.09,38.71,348.38
+56513760,10/25/2011,Lyons-Murphy,Lawrence LLC,7110.4,711.04,6399.36
+72473480,10/30/2020,"Lee, Taylor and Thompson",Ball and Sons,82.2,8.22,73.98
+95877096,07/01/2016,"Allen, Johnson and Edwards","Gomez, Mercado and Nichols",529.9,52.99,476.91
+16979918,02/18/2018,Wood Ltd,"Patterson, Trevino and Browning",8218.64,821.86,7396.78
+85583861,11/29/2020,Wong and Sons,Blankenship-Yates,5669.92,566.99,5102.93
+53923577,04/19/2017,"Hamilton, Martin and Benson",Knapp. Moore and Cooper,1938.76,193.88,1744.88
+52337235,05/30/2020,Nicholson and Sons,"Gallegos, Shea and Lawson",507.47,50.75,456.72
+43106482,06/15/2019,Graham-Gonzalez,"Vincent, Johnson and Cortez",295.44,29.54,265.9
+77939527,10/21/2013,Moore Group,Russo-Sexton,116.29,11.63,104.66
+60358070,03/29/2019,Vasquez-Hogan,Compton-Hahn,8695.03,869.5,7825.53
+45290929,05/19/2014,"Garcia, Smith and Nelson",Garrison Inc,71.39,7.14,64.25
+99034529,08/16/2011,Patterson-Bryant,Allen-Alvarez,618.89,61.89,557.0
+54350218,07/29/2018,Lawrence LLC,"Richards, Pittman and Scott",482.25,48.23,434.02
+66017174,03/26/2021,Williams-Merritt,"Richards, Johnson and Harper",5888.8,588.88,5299.92
+52676405,09/02/2017,Phillips-Barnes,Avila-Miller,165.94,16.59,149.35
+91203765,12/18/2019,Knight-Velez,Nichols-Williams,606.66,60.67,545.99
+64809205,08/18/2014,Miller Inc,"Mason, Melton and Matthews",716.27,71.63,644.64
+53875869,07/12/2012,Mitchell Ltd,"Elliott, Kelly and Turner",66.0,6.6,59.4
+16662010,08/28/2016,Smith-Cook,Snyder-Johnson,2259.1,225.91,2033.19
+13310164,01/16/2020,Montgomery LLC,Campbell-Flores,18749.5,1874.95,16874.55
+67651165,05/25/2018,Harris Ltd,"Atkins, Benton and Cortez",675.46,67.55,607.91
+74825616,11/10/2011,"White,",and Mcdaniel,471.15,47.12,424.03
+27301261,10/09/2012,Williams LLC,Hernandez-Anderson,544.46,54.45,490.01
+57976720,01/02/2018,Mcintosh-Taylor,"Casey, Watkins and Delgado",916.21,91.62,824.59
+38870308,08/01/2019,Dunn-Campbell,"Ramirez, Donaldson and Lane",328.83,32.88,295.95
+66172709,02/27/2015,Adams Inc,Ferguson Inc,72257.7,7225.77,65031.93
+37999492,10/22/2017,Smith Ltd,"Jones, Miller and Yoder",2474.95,247.5,2227.45
+46569899,10/14/2018,Cooper PLC,"Harris, Robles and Martinez",2348.08,234.81,2113.27
+10823698,09/26/2020,Hernandez Ltd,Huerta-Cortez,57483.07,5748.31,51734.76
+49458748,03/08/2019,"Cameron, Palmer and Martin",Martin-Flores,1143.66,114.37,1029.29
+63665479,02/12/2017,Lowery LLC,Carrillo-Montoya,176.0,17.6,158.4
+25939833,03/28/2014,Rodgers LLC,Peterson Ltd,3933.72,393.37,3540.35
+70123184,01/28/2016,Kelly. Hernandez and Vaughan,Cooley Ltd,749.99,75.0,674.99
+89404218,10/17/2017,Rivera LLC,Zamora-Robbins,858.11,85.81,772.3
+99763738,06/14/2017,Wheeler-Dawson,"Franklin, Alexander and Ford",403.25,40.33,362.92
+90885385,12/26/2012,"Gross, Williams and Robinson","Randall, Murphy and Bowman",397.96,39.8,358.16
+65507091,07/30/2014,"Pacheco, Simmons and Coleman",Hensley LLC,67572.13,6757.21,60814.92
+69045418,06/09/2015,Thompson-Hopkins,Zavala-Brooks,26.98,2.7,24.28
+28590433,09/27/2016,White Group,Hoffman Inc,15804.54,1580.45,14224.09
+38096197,02/23/2019,Cook-Ortiz,Morgan LLC,24.75,2.48,22.27
+84423800,10/11/2019,"Reyes, Fox and Martinez",Morgan Ltd,1026.71,102.67,924.04
+58805260,03/07/2019,Murray-Parsons,"James, Johnson and Martin",5458.46,545.85,4912.61
+11489615,07/06/2016,Jones-Flores,Fields and Sons,303.29,30.33,272.96
+70521557,04/12/2020,Houston-Jacobs,Ramirez-Williams,117.6,11.76,105.84
+19537372,07/28/2012,Richardson LLC,Rodriguez Ltd,6016.84,601.68,5415.16
+62515232,11/14/2019,Cox-Mendoza,Yang LLC,14934.73,1493.47,13441.26
+81163184,10/23/2017,Harrison-Melton,Hoffman-Daniel,9.36,0.94,8.42
+97294846,05/23/2020,Morgan and Sons,"Fuller, Baldwin and Michael",264.09,26.41,237.68
+46301857,04/08/2017,Murphy-Sanders,"Parker, Graham and Swanson",65.29,6.53,58.76
+13869338,06/24/2018,Torres-Mendez,Burnett-Garcia,5589.55,558.96,5030.59
+75367021,11/12/2018,Martinez-Ramirez,"Lawrence, Stevens and Robinson",36651.71,3665.17,32986.54
+30592071,08/22/2016,Spencer PLC,Woods PLC,143.0,14.3,128.7
+76903393,07/24/2012,"Young, Owens and Hall",King-Wells,5230.4,523.04,4707.36
+88630006,02/18/2017,Pena-White,"Barton, Haynes and Washington",33794.35,3379.43,30414.92
+41389063,03/17/2021,"Carpenter, Robinson and Jackson","Davis, Li and Coleman",16.67,1.67,15.0
+65882528,01/08/2014,"Andrews, Smith and Simon","Hale, Adams and Kramer",185.75,18.57,167.18
+27139567,07/14/2017,"Vargas, Miller and Miller",Morris  Gentry and Nguyen,48517.63,4851.76,43665.87
+66002809,11/07/2017,Bailey Inc,Chen-Higgins,569.21,56.92,512.29
+69941787,03/03/2012,Hanson PLC,Nelson-Chandler,35572.0,3557.2,32014.8
+60263180,10/11/2012,"Costa, Swanson and Pittman",Johnson Inc,488.7,48.87,439.83
+27543706,07/20/2020,"Kaiser, Hays and Cook",Holland PLC,48801.1,4880.11,43920.99
+69649998,04/11/2017,"Palmer, Jordan and Shannon","Jackson, Gomez and Dillon",8679.0,867.9,7811.1
+77513425,02/12/2021,Wang and Sons,"Rogers, Fitzpatrick and Salazar",346.19,34.62,311.57
+18531177,04/30/2015,"Adkins, Campbell and Butler","Bird,",245.2,24.52,220.68
+46405643,05/16/2018,Wilson Inc,Burke-Nelson,2816.88,281.69,2535.19
+55735711,11/03/2017,"Reese,",Henderson and Pollard,87906.6,8790.66,79115.94
+88273503,01/17/2021,Clark and Sons,Rodriguez-Jennings,549.98,55.0,494.98
+98418938,08/31/2018,Hill-Jones,"Johnson, Anderson and Hartman",1286.99,128.7,1158.29
+59482422,02/22/2016,Avila-Espinoza,"Davis, Miller and Mcfarland",934.31,93.43,840.88
+45241268,10/25/2018,Forbes and Franklin,Goodman-Rangel,220.44,22.04,198.4
+26343874,07/17/2013,Smith Ltd,Herring-Floyd,3490.29,349.03,3141.26
+12342928,04/12/2019,Robinson and Sons,"Hanna, Mathis and Zuniga",819.69,81.97,737.72
+39390025,01/17/2019,Miller PLC,Sullivan-Sanchez,1332.32,133.23,1199.09
+42063568,06/21/2016,Malone-Gonzalez,Kim-Anderson,2977.67,297.77,2679.9
+41925448,08/19/2019,Keith LLC,Wang Ltd,395.96,39.6,356.36
+63433526,09/08/2017,Rangel Inc,Hudson Ltd,572.0,57.2,514.8
+19961329,02/24/2015,Martin Group,Cox-Hall,40.69,4.07,36.62
+77281821,01/13/2014,Stephens LLC,Ramirez. Anderson and Hughes,29897.5,2989.75,26907.75
+75499908,11/15/2017,Salazar PLC,Daniel LLC,1161.01,116.1,1044.91
+51719586,08/25/2012,"Oliver, Rodriguez and Taylor",Taylor-Neal,3.29,0.33,2.96
+30386285,09/28/2020,Wagner-Weaver,Rodriguez and Sons,23844.07,2384.41,21459.66
+25796631,07/03/2013,"Mercado, Fields and Lewis",Rogers-Jones,257.95,25.8,232.15
+58162869,05/18/2019,"Foster, Jones and Contreras",Stevens and Sons,36210.72,3621.07,32589.65
+65923175,12/13/2019,Hurst-Humphrey,Huber-Johnson,891.0,89.1,801.9
+61819195,08/28/2019,Mason-Beltran,"Morrison, Stewart and Graham",312.04,31.2,280.84
+81432357,07/30/2020,Tran LLC,"Golden, Gross and Rivera",10305.77,1030.58,9275.19
+19136863,11/15/2013,Lewis Group,"Avila, Garcia and Murray",2521.04,252.1,2268.94
+56114837,10/30/2013,"Davis, Garrett and Nichols",Hill-Smith,109.96,11.0,98.96
+80918693,06/19/2020,Charles-Parsons,"Jacobs, Patterson and Church",748.24,74.82,673.42
+65059169,09/12/2018,Rodriguez-Harrington,Smith Group,1017.85,101.79,916.06
+83613779,06/25/2014,Larson-Grant,"Weiss, Beard and Ayala",897.52,89.75,807.77
+70284416,04/15/2012,Johnson PLC,Marshall-Perez,32.97,3.3,29.67
+40394912,03/23/2020,Mccullough-Bradley,Cross-Estrada,1369.5,136.95,1232.55
+99096943,10/08/2018,Hughes-Hernandez,Walker Group,231.39,23.14,208.25
+72744145,03/29/2016,"Elliott, Simon and Taylor","Hopkins, Graves and Baker",3085.5,308.55,2776.95
+43551281,11/02/2014,Phillips Group,Bowen-Schroeder,2089.23,208.92,1880.31
+12222347,03/18/2017,"Gregory, Patterson and Fischer",Wilson PLC,136.13,13.61,122.52
+26388025,09/01/2018,"Green, Sanchez and Shannon",Robertson-Davis,20.72,2.07,18.65
+13044521,01/02/2013,Johnson Group,Garcia and Sons,53078.96,5307.9,47771.06
+10457894,08/21/2012,Martin LLC,Morgan-Houston,215.04,21.5,193.54
+59336079,01/09/2012,Perry. Brown and Hudson,Rogers-Brown,2.19,0.22,1.97
+94292113,06/06/2016,"Sosa, Maynard and Grimes",Johnson and Sons,962.46,96.25,866.21
+51265939,11/16/2016,Leonard-,Forbes and Allen,5906.47,590.65,5315.82
+43883632,06/20/2020,"Walker , Serrano and Garcia","Wu, Chungand White",300.0,30.0,270.0
+65095335,02/15/2017,Payne-Davis,Flores LLC,46910.41,4691.04,42219.37
+14361748,09/09/2018,"Nelson, Ellis and Gregory","Becker,",412.36,41.24,371.12
+31311902,06/04/2017,"Hodges, Porter and Bass","Young, Rosales and Graham",467.17,46.72,420.45
+29870205,03/15/2013,"Banks, Wright and Mills",White LLC,1210.29,121.03,1089.26
+16692901,04/03/2018,Jackson-Oliver,Tucker-Diaz,79.13,7.91,71.22
+78962884,01/03/2019,Thomas PLC,Anderson-Rodriguez,409.05,40.91,368.14
+27216737,05/23/2018,"Nicholson, Hamilton and Holder",Campbell and Sons,18561.36,1856.14,16705.22
+80797635,11/22/2014,"Franco, Richardson and Miller",Decker Group,557.4,55.74,501.66
+76658127,10/23/2011,Crawford-Byrd,Sherman PLC,628.0,62.8,565.2
+59326638,05/27/2013,Ashley-Shaw,"Huber ,",158.38,15.84,142.54
+64281058,11/08/2019,"Zuniga, Short and Jensen",Wells Ltd,15416.49,1541.65,13874.84
+28935386,02/25/2017,Bishop Group,"Mayer, Richardson and Gamble",3157.01,315.7,2841.31
+79587541,08/02/2014,Baker-Wagner,"Horton, Gillespie and Moore",10.99,1.1,9.89
+29593215,11/20/2017,Hooper Group,Washington; Robertson and Howard,462.97,46.3,416.67
+61264237,10/25/2020,"Larson, Jones and Liu",Cisneros Group,288.15,28.81,259.34
+93062905,08/16/2014,"Gaines, Wilson and Garner",Anderson Group,1800.81,180.08,1620.73
+26363966,06/13/2016,"Griffin, Cox and",Fox Inc,323.88,32.39,291.49
+47703225,06/18/2018,Lee and Sons,Green Ltd,56338.59,5633.86,50704.73
+19512841,06/18/2012,Camacho-Stewart,Fleming Ltd,1102.9,110.29,992.61
+86976994,08/02/2020,Williams Inc,"Gonzalez, Taylor and Gonzales",852.5,85.25,767.25
+86602235,04/03/2021,Yoder Inc,Barnes-Morton,3729.94,372.99,3356.95
+33658471,12/24/2016,Rodriguez-Smith,LLC,272.47,27.25,245.22
+83186249,03/06/2014,Jacobs-Curtis,Moody LLC,9103.46,910.35,8193.11
+95710850,10/30/2015,Mckenzie PLC,"Salazar, Dunlap and Graham",41.8,4.18,37.62
+99214533,05/25/2017,"Burns, Padilla and Daniels",Tapia-Warren,5940.0,594.0,5346.0
+10372826,05/15/2019,"Graham, Briggs and Anderson",Moore Group,276.6,27.66,248.94
+54533510,02/10/2021,Tucker Inc,Skinner Group,63.69,6.37,57.32
+94198533,08/03/2015,"Russell, Andrews and Hayes",Brooks Group,2350.26,235.03,2115.23
+99788357,10/14/2018,Lee-Everett,"Valdez, Young and Ingram",4.36,0.44,3.92
+25864435,01/08/2018,"Frazier, Ruiz and Robertson",Glover-Welch,1186.57,118.66,1067.91
+39760888,07/20/2017,Williamson-Rogers,Yates and Sons,569.69,56.97,512.72
+62842838,08/27/2019,"Carson, Holder and Roberts",Hill-Garcia,20710.8,2071.08,18639.72
+60241381,10/02/2018,Stevens-Black,"Higgins, Bautista and Harrison",115.39,11.54,103.85
+87689704,03/24/2020,Lynch-Young,Gonzalez-Williams,687.5,68.75,618.75
+64125453,03/25/2013,Soto and Sons,Campos PLC,296.91,29.69,267.22
+36063205,01/06/2016,Morse PLC,Webster Group,110.0,11.0,99.0
+80036269,02/27/2018,Mccarty-Mcgee,"Hull, Page and Perez",79238.76,7923.88,71314.88
+71887110,02/07/2013,"Baker, Mitchell and Cooper",Adams Group,2595.99,259.6,2336.39
+20653012,08/03/2013,Smith and Sons,Coleman Inc,640.15,64.02,576.13
+55979366,01/21/2016,Johnson PLC,Gonzalez-Aguilar,859.79,85.98,773.81
+43417184,01/15/2017,"Johnson, Frye and Jones",Garner-Robinson,339.79,33.98,305.81
+16925671,07/14/2012,Patterson-Carrillo,"Robertson, Morton and Levine",188.89,18.89,170.0
+25698672,08/01/2015,"Gordon, Alvarado and Jones",Manning-Ho,127.0,12.7,114.3
+19005698,04/27/2019,Costa PLC,"Middleton, Lee and Peters",84274.59,8427.46,75847.13
+16131761,12/04/2015,"Figueroa, Richard and Hunter",Watts-Glover,398.16,39.82,358.34
+96448980,04/03/2013,Davis and Sons,Duarte Ltd,5034.62,503.46,4531.16
+33289699,12/24/2012,Hall-Martinez,Haynes-Woods,439.95,44.0,395.95
+86883880,06/16/2018,Rhodes. Young and Yoder,Davis PLC,225.19,22.52,202.67
+76330023,05/04/2018,Baker-Jackson,Obrien Ltd,2810.26,281.03,2529.23
+86091106,09/22/2013,Diaz-Nguyen,Strong-Chavez,648.93,64.89,584.04
+54569960,12/06/2020,Copeland-Hudson,"Jones, Butler and Olson",323.11,32.31,290.8
+36529974,07/22/2017,Harrell LLC,"Morris, Trujillo and Rhodes",2566.09,256.61,2309.48
+24048799,05/21/2014,Rodriguez-Jackson,"Williams, Fletcher and Taylor",5.85,0.58,5.27
+54896869,01/20/2019,Arnold PLC,Odonnell-Kirk,33527.36,3352.74,30174.62
+42242778,03/05/2017,Roberson and Sons,"Moore,",26577.76,2657.78,23919.98
+81205197,11/23/2016,Lindsey Inc,"Hawkins, Robinson and Pittman",1126.13,112.61,1013.52
+59932057,01/17/2021,Navarro-Jensen,Jones Inc,19932.0,1993.2,17938.8
+23894332,06/16/2015,Hill-Perez,Mora-Manning,82880.5,8288.05,74592.45
+91966464,08/24/2020,Taylor and Sons,Hays and Sons,1390.75,139.08,1251.67
+79111644,04/19/2020,Jones. Kelly and Yang,"Phillips,",582.7,58.27,524.43
+45802970,03/30/2021,Walter-Robbins,"Lopez, Pearson and Garcia",3686.67,368.67,3318.0
+74336205,10/17/2016,Smith and Sons,Chen-Garcia,7973.98,797.4,7176.58
+37020779,12/23/2019,"Duke, Levy and Arnold",Jenkins-Lewis,394.34,39.43,354.91
+67528272,01/15/2020,Reyes Group,Adams Inc,437.7,43.77,393.93
+56282973,06/30/2015,"Davis, Orozco and Walsh","Boyer, Trevino and Hines",46273.39,4627.34,41646.05
+35893514,12/23/2019,Oliver LLC,Merritt and Sons,70.1,7.01,63.09
+38248291,06/18/2012,Campbell and Sons,Weber-Torres,305.57,30.56,275.01
+37702939,03/02/2013,Martinez Inc,Lopez Inc,521.64,52.16,469.48
+76059860,03/04/2020,"Mills, Harrington and Winters",Owens-Harrison,36.03,3.6,32.43
+93281048,11/27/2017,Hicks and Hughes,"Benson, Medina and Hamilton",42668.81,4266.88,38401.93
+34287467,06/21/2017,"Rowe, Payne and Stewart",Daniel LLC,223.01,22.3,200.71
+21628539,01/25/2018,Camacho Group,Hall Inc,262.63,26.26,236.37
+75106829,09/03/2011,"Young, Gonzalez and Russell",Adams. Garza and Lynch,354.15,35.41,318.74
+32717637,01/08/2013,Armstrong and Sons,Daniels-Miles,119.87,11.99,107.88
+23706524,12/15/2013,"Carter, Boyer and Ware",Walker LLC,146.27,14.63,131.64
+34310027,09/06/2016,Moore Ltd,Thomas-Lee,293.05,29.31,263.74
+48650328,01/23/2019,Dunn PLC,Steele PLC,3120.51,312.05,2808.46
+35302925,12/18/2012,Hutchinson PLC,Melton-Gutierrez,19938.2,1993.82,17944.38
+72455228,05/11/2021,"Potts, Reed and Miller",Brady LLC,2155.98,215.6,1940.38
+96900726,05/11/2014,"Williams, Smith and Welch",Nielsen-Phillips,98.96,9.9,89.06
+43846862,01/10/2017,Phillips PLC,"Elliott, Moreno and Garcia",5296.43,529.64,4766.79
+33292422,11/13/2014,"Aguirre, Oliver and Gaines",Peterson-Bell,300.0,30.0,270.0
+27892893,01/16/2020,Reeves-Campbell,Duncan and Sons,16691.02,1669.1,15021.92
+72238973,07/25/2011,Holt Ltd,"Morris, Robinson and Porter",532.0,53.2,478.8
+45181097,02/24/2018,"Long, Alvarez and Mendoza",Hobbs Group,500.29,50.03,450.26
+77205533,11/29/2011,Massey-Guzman,"Murphy, Fleming and Bentley",340.99,34.1,306.89
+84635791,04/17/2020,"Jimenez, Cummings and Ross",Jones Ltd,351.96,35.2,316.76
+49740963,08/22/2017,Flores-Reilly,Moore Ltd,594.52,59.45,535.07
+43825047,05/09/2020,"Diaz, Bryan and Garcia",Price-Williams,3820.39,382.04,3438.35
+95566234,12/25/2012,Gallagher-Williams,"Jones, Green and Nolan",432.22,43.22,389.0
+66789639,09/19/2011,Thomas Group,Ferguson and Sons,298.42,29.84,268.58
+89174655,01/19/2016,Hayden-Young,Guerrero Group,111.31,11.13,100.18
+48902311,03/31/2016,Hill Group,Calhoun PLC,645.56,64.56,581.0
+56192997,08/16/2019,Scott and Sons,"Ingram, Mcdaniel and Wilson",3013.9,301.39,2712.51
+94404257,07/03/2013,Cruz PLC,Sandoval-Phillips,138.9,13.89,125.01
+10596025,12/31/2020,"Hobbs, Bennett and Juarez","Mendez, Carrillo and Bush",2601.39,260.14,2341.25
+92034501,12/12/2015,"Smith, Anderson and Johnson","Rodriguez, Johnson and David",15764.17,1576.42,14187.75
+71349588,01/12/2014,Becker-Miller,Patterson-Rhodes,412.7,41.27,371.43
+69087316,08/12/2011,Simmons-Henry,Adkins LLC,91.39,9.14,82.25
+53192110,07/28/2019,Rogers Group,"George, Solis and Roberts",16.47,1.65,14.82
+81296657,09/14/2018,Schmidt-Fitzgerald,Gordon-James,1059.91,105.99,953.92
+64248693,01/26/2018,"Morgan, Rogers and Brown","Cook, Anderson and Bowen",1490.0,149.0,1341.0
+89098949,11/18/2018,Mason-Cross,Short-Gonzalez,26764.68,2676.47,24088.21
+35471025,12/19/2015,"Nixon, Mclean and Nelson","Garcia, Castro and Smith",5826.92,582.69,5244.23
+10817861,06/09/2020,Hughes-Jones,Shaw,11880.0,1188.0,10692.0
+21097773,01/05/2020,"Jones, Maddox and Brown",Becker Group,76.98,7.7,69.28
+71177260,06/11/2014,Henry Inc,Wilson and Green,422.55,42.26,380.29
+43546497,08/26/2017,Ramos-Gomez,Davis Ltd,37.05,3.71,33.34
+65166425,11/14/2020,Wagner PLC,Gutierrez-Williams,138.53,13.85,124.68
+31007296,05/06/2016,"Farley, Jones and Williams","Eaton, White and Turner",764.24,76.42,687.82
+92802196,04/09/2017,Cruz-Rice,Phillips Group,686.75,68.67,618.08
+76954213,08/11/2012,"Martin, Mclaughlin and Stevens",Jennings Inc,403.84,40.38,363.46
+76654515,04/09/2012,Lopez-Nguyen,Bradford-Graham,70.52,7.05,63.47
+58097062,04/05/2013,Wright-Alvarez,Harper-Flynn,31822.25,3182.23,28640.02
+66700610,06/19/2013,Collins-Cooley,Grant PLC,1451.91,145.19,1306.72
+45425546,07/13/2017,"Marshall, Nelson and Hudson","Walker, Foster and Brandt",6232.82,623.28,5609.54
+87280945,03/05/2012,Burton Inc,"Daniels, Garcia and Larson",1095.56,109.56,986.0
+29653721,10/07/2017,Barker LLC,Reyes LLC,767.32,76.73,690.59
+47015720,01/29/2019,"Huber, Graves and Jensen",Robbins Kelley and Lewis,274.88,27.49,247.39
+90068152,08/11/2018,Rice Group,Clark-Lopez,577.31,57.73,519.58
+48186352,06/10/2013,Silva-Horn,Gonzalez-Brown,961.36,96.14,865.22
+30642722,10/06/2015,James LLC,Peterson Inc,187.85,18.79,169.06
+38557956,08/16/2013,Lopez-Fitzgerald,"Wilson, Freeman and Lyons",584.48,58.45,526.03
+68330075,10/08/2011,Mills-Nicholson,"Shaw, Reeves and Valdez",230.97,23.1,207.87
+26110076,05/20/2012,Barnes Ltd,Turner-Palmer,1657.58,165.76,1491.82
+98341217,09/16/2011,"Marks, Hoover and Miles",Huynh-Pacheco,251.65,25.17,226.48
+96556696,02/25/2016,"Paul, Wilson and Gonzalez",Miller PLC,1025.61,102.56,923.05
+51890008,10/21/2020,Burke Ltd,Velasquez-Lopez,51516.88,5151.69,46365.19
+49106170,04/30/2013,Jackson-Johnson,"Huerta, Graham and Campbell",3740.0,374.0,3366.0
+97410469,02/12/2018,"Nelson, Beard and Hill",Kidd Group,167.57,16.76,150.81
+95894022,07/17/2014,"Wilson, Sullivan and Lucas","Cruz, Miller and Brown",169.34,16.93,152.41
+73707762,12/13/2017,Prince-Gutierrez,Oneill Inc,1221.77,122.18,1099.59
+72677375,08/04/2013,"Potter, Jackson and Brooks",Gonzalez-Stephens,527.95,52.8,475.15
+26871861,05/15/2014,Johnson Inc,Casey-Osborn,85.76,8.58,77.18
+19078061,03/03/2013,Wilson PLC,Combs Group,51869.98,5187.0,46682.98
+71449499,09/09/2015,Juarez PLC,Peters-Santiago,193.02,19.3,173.72
+19471831,04/09/2014,Palmer Ltd,"Rios, Oneill and Rowe",44745.59,4474.56,40271.03
+65524700,02/23/2020,Kirk-Green,Hall-Cole,10316.95,1031.7,9285.25
+15226383,12/13/2012,Banks Group,Hudson-Calderon,331.99,33.2,298.79
+13304079,11/12/2011,"Robles, Murray and Phillips",Carter-Hill,2200.0,220.0,1980.0
+31137784,01/27/2015,"Adams, French and Lee",Arnold and Sons,76.96,7.7,69.26
+44897195,09/04/2018,"Williams, Chandler and Romero","Rodriguez, Fleming and Flores",19.22,1.92,17.3
+98442092,06/10/2015,"Hudson, Hinton and Phillips",Castillo-Price,172.71,17.27,155.44
+12920327,08/28/2014,Thomas-Woods,Weber Inc,2529.57,252.96,2276.61
+76820481,07/08/2016,Vargas-Hughes,Bradshaw-Wall,117.04,11.7,105.34
+70362207,01/12/2017,"Rodriguez, Wood and Wright",Patel-Matthews,1780.78,178.08,1602.7
+64480147,04/09/2012,Byrd Group,"Leonard, Torres and Sutton",3046.86,304.69,2742.17
+85335509,06/09/2011,Frank-Guerrero,Allen Ltd,5345.89,534.59,4811.3
+18393770,07/16/2013,Taylor-Davis,Gonzalez Inc,4330.11,433.01,3897.1
+66020741,10/11/2014,Gonzales  Kelly and Berry,Mcdonald PLC,44.0,4.4,39.6
+32131502,02/26/2019,"Campbell, Mathis and Johnson","Jimenez, Smith and Lee",6640.07,664.01,5976.06
+78265258,09/26/2016,Duran-Cole,Patel Group,228.71,22.87,205.84
+34528548,11/02/2015,"Garcia, Stewart and Payne",Huerta Ltd,802.73,80.27,722.46
+25222301,06/02/2017,Vargas-Mata,"Moody, Thompson and Evans",18230.85,1823.09,16407.76
+20583097,09/16/2019,Gomez-Schwartz,Jones PLC,92902.69,9290.27,83612.42
+89909949,01/04/2017,"Williams, Stewart and Ward",Bullock-Terry,285.82,28.58,257.24
+82087318,07/31/2019,Hughes LLC,Khan LLC,12119.61,1211.96,10907.65
+22007301,06/25/2017,"Ellis, Hall and Lamb",Crawford Group,29325.79,2932.58,26393.21
+16798931,10/15/2018,Duncan and Sons,Williams-Rubio,778.49,77.85,700.64
+18884359,09/04/2015,Tran PLC,"Fields, Bennett and Dodson",12627.75,1262.78,11364.97
+23004223,03/05/2020,"Jimenez, Hicks and Bailey",Gomez Ltd,850.54,85.05,765.49
+92964019,01/23/2013,"Silva, Moreno and Henry",Williams Inc,11788.23,1178.82,10609.41
+12007995,04/08/2012,Jones and Sons,"Jenkins, Cobb and Woods",22.0,2.2,19.8
+56159495,04/01/2012,Chen-Hartman,Jackson Ltd,3851.97,385.2,3466.77
+36793561,10/29/2012,"Roberts, Gonzalez and Davis",Young Group,675.82,67.58,608.24
+68593869,12/24/2017,Horne LLC,"Patel, Johnson and Williams",162.35,16.23,146.12
+80028090,11/20/2018,Shaw-Miller,Burke-Gordon,5899.43,589.94,5309.49
+30221274,03/05/2021,Lynch-Coleman,Henry-Malone,1593.58,159.36,1434.22
+92627663,05/12/2018,Solis Group,"Nguyen,",23454.63,2345.46,21109.17
+65129596,09/12/2017,Lyons LLC,Mccormick-Williams,292.03,29.2,262.83
+61268082,10/23/2013,"Henson, Mccarthy and Hart",Garcia Group,14.0,1.4,12.6
+99923268,05/29/2012,Stone Group,Morrison-Donaldson,210.8,21.08,189.72
+60860535,09/14/2015,"Shields, Copeland and Gallegos",Lamb Group,153.97,15.4,138.57
+42535887,09/04/2014,Williams-Perez,Bean and Sons,879.95,88.0,791.95
+70235468,08/28/2012,Charles. Black and Vasquez,"Lang, Davenport and Young",117.7,11.77,105.93
+85315696,07/19/2011,Johnson; Morales and Logan,Spears-Martinez,176.52,17.65,158.87
+56414170,12/17/2016,Espinoza Group,Rice-Ruiz,295.55,29.56,265.99
+28608590,07/05/2013,Smith LLC,Cervantes and Sons,11021.86,1102.19,9919.67
+51089508,12/30/2018,"Sullivan, Li and Lindsey","Matthews, Taylor and Robinson",3867.63,386.76,3480.87
+52301916,10/20/2014,Rose LLC,Sullivan Ltd,207.53,20.75,186.78
+97286997,07/07/2020,"Herrera, Carney and Davis","Patton, Terry and Franco",222.3,22.23,200.07
+60050779,08/10/2020,Garcia-Olson,Phillips-Bradford,566.78,56.68,510.1
+19852419,12/11/2020,Marsh-Baker,Sanders and Sons,3139.95,314.0,2825.95
+61637938,05/10/2014,"Jones, Robertson and Ramirez","Mcmillan, Hanna and Grant",984.56,98.46,886.1
+67113656,09/07/2015,Henson-Cross,"Murray, Mckinney and Hayes",1154.97,115.5,1039.47
+29033172,05/03/2021,"Davis, Leon and Morgan","Olson, Michael and Matthews",321.32,32.13,289.19
+54445950,05/15/2019,Coffey Ltd,"Johnston, Crosby and Alexander",53550.75,5355.08,48195.67
+59150399,10/13/2014,Oliver-Serrano,Silva Inc,139.39,13.94,125.45
+57168813,10/01/2017,"Lee, Young and Krause",Oconnor Inc,19.77,1.98,17.79
+17887323,02/09/2018,Guerra PLC,Smith Inc,7098.43,709.84,6388.59
+60907167,09/02/2013,Sanchez-Villanueva,Freeman-Taylor,2015.04,201.5,1813.54
+99749241,05/07/2017,Wilkinson Group,Brooks Ltd,35697.02,3569.7,32127.32
+15700884,01/15/2021,Franklin PLC,Schultz Group,83.96,8.4,75.56
+79709420,02/18/2018,Foster-Fowler,"Santana, Lloyd and Cook",6645.73,664.57,5981.16
+14875723,04/11/2014,Gray Inc,Perkins LLC,26591.16,2659.12,23932.04
+68106191,07/05/2019,"Mullins, Scott and Mclaughlin","Johnson, White and Lee",105.94,10.59,95.35
+58478169,07/04/2016,Conley Ltd,Wells-Avery,12261.98,1226.2,11035.78
+35989405,08/24/2016,"Dominguez, Lee and Simpson","Scott, Clark and Gonzalez",6325.0,632.5,5692.5
+69990274,07/21/2019,Spencer-Potter,Salazar Inc,434.42,43.44,390.98
+99530936,08/24/2019,Knight Ltd,Martinez PLC,5536.2,553.62,4982.58
+28688861,06/13/2012,Hall-Johnston,"Walker, Rojas and Wells",2655.37,265.54,2389.83
+67615206,05/01/2017,"Cole, Andrade and Horn","Jimenez, Young and Carpenter",3714.5,371.45,3343.05
+11187242,02/25/2020,Powell Ltd,Lee Ltd,235.92,23.59,212.33
+38631441,02/08/2016,Pacheco-Booker,Brooks,3640.86,364.09,3276.77
+20385371,11/08/2014,Hess and Sons,Smith-Hobbs,1627.96,162.8,1465.16
+99741629,10/12/2020,Smith LLC,"Bean, Cunningham and Taylor",454.76,45.48,409.28
+90508672,04/16/2020,Stone-Waller,Shaw Group,7052.89,705.29,6347.6
+35850942,11/26/2015,Gonzales and Sons,Phillips LLC,35342.91,3534.29,31808.62
+93035437,07/23/2017,Barber LLC,Matthews-Bautista,44262.48,4426.25,39836.23
+52998962,03/29/2020,Gutierrez-Long,Mccarty-Hoffman,712.85,71.29,641.56
+22396736,03/09/2012,Carroll-Cardenas,Smith CLC,285.95,28.59,257.36
+87973938,11/19/2015,"Robinson, Mcclain and Moore",Harrison-Davis,1393.63,139.36,1254.27
+15259432,02/06/2016,"Franklin, Buchanan and Reed","Ford, Myers and Walton",82.89,8.29,74.6
+47567823,03/23/2019,Brown-Foster,Thomas PLC,87.07,8.71,78.36
+27485789,10/14/2013,"Lopez, Franklin and Chapman","Lopez, Thompson and Thomas",705.92,70.59,635.33
+53181869,05/21/2020,Sanchez-Williams,Turner-Brown,58523.19,5852.32,52670.87
+98151772,09/30/2019,"Sexton, Rivera and Pineda",Wright-Lopez,188.09,18.81,169.28
+48682438,03/01/2020,Williams PLC,Cox Ltd,71.06,7.11,63.95
+78873710,12/14/2015,Weber-Wagner,Barry. Patterson and Greer,41306.81,4130.68,37176.13
+72310470,05/10/2019,Smith-Bennett,Hartman-Cooley,2376.0,237.6,2138.4
+28294642,04/26/2018,Shah-Hancock,Meyer-Ramirez,27515.95,2751.6,24764.35
+77029419,01/13/2020,"Clark, Moran and Johnson","Mclaughlin, Meza and Wood",454.72,45.47,409.25
+24680775,03/28/2013,"Jarvis, Soto and Wilkins","Graham, Luna and Greene",61.51,6.15,55.36
+15523094,04/06/2018,"Garcia, Anderson and Short","Ryan, Velasquez and Dunn",51966.71,5196.67,46770.04
+37481348,09/13/2014,"Barr, Bennett and Williams","Johnson, Price and Lane",14030.36,1403.04,12627.32
+34977445,12/04/2011,Pace-Baker,Stanley. Cooper and Koch,15094.83,1509.48,13585.35
+93799370,06/28/2016,Park PLC,Perry-Delgado,875.1,87.51,787.59
+33587413,11/23/2018,Miller Group,Edwards. King and Oliver,45653.41,4565.34,41088.07
+39623428,11/23/2019,Rodriguez-Mckinney,Smith-Ross,59.0,5.9,53.1
+42266538,10/04/2019,Haas Group,Washington-Willis,44.85,4.49,40.36
+57468195,12/25/2013,"Hutchinson, Williams and Wilson",Adams-Campbell,98.58,9.86,88.72
+88741818,08/17/2015,"Lawson, Martin and Young","Davis, Rodriguez and Williams",3386.35,338.63,3047.72
+26925356,01/05/2017,"Gomez, Sanchez and Flores","Freeman, Williams and Rodriguez",1237.74,123.77,1113.97
+56731210,10/25/2011,"Crawford, Moore and Romero",Andrade and Sons,665.43,66.54,598.89
+45325258,02/13/2012,Krueger LLC,Vasquez PLC,1821.48,182.15,1639.33
+15128200,03/28/2013,Patterson LLC,Dyer-Griffith,57.2,5.72,51.48
+88072177,02/08/2019,White Group,Cruz-Clark,194.56,19.46,175.1
+69816333,07/07/2014,Mclaughlin-Mendoza,"Huff, Colon and Lang",198.0,19.8,178.2
+29086575,07/08/2020,"Booth, Weber and Wall",Randolph and Sons,17124.42,1712.44,15411.98
+20701368,02/02/2012,Hernandez Inc,Marsh PLC,51016.77,5101.68,45915.09
+52093915,08/29/2017,Cooper Group,West LLC,1722.39,172.24,1550.15
+20813410,08/15/2015,Patterson-Harris,"Deleon, Molina and Johnson",311.1,31.11,279.99
+59070830,11/25/2020,"Forbes, Newton and Clayton",Yang. Hicks and Thomas,716.83,71.68,645.15
+22765594,04/11/2018,"Villa, Smith and Clark","Hernandez, Lindsey and Anderson",397.29,39.73,357.56
+47990906,12/13/2015,Reynolds PLC,Garcia-Thompson,362.42,36.24,326.18
+61111603,08/08/2012,Mack-Jones,"Olsen, Williams and Adams",306.44,30.64,275.8
+60795755,11/30/2011,Jones LLC,Fritz Group,29.48,2.95,26.53
+61026262,08/03/2013,Butler PLC,"Wood, Williams and Lozano",2623.28,262.33,2360.95
+97675851,05/25/2016,Baird PLC,"Smith, Reynolds and Dunn",154.78,15.48,139.3
+83239748,08/14/2017,"Jennings, Delgado and Bell",Clark Ltd,22.0,2.2,19.8
+52060328,10/11/2019,Johnson-Cain,"West, Cooper and Welch",177.1,17.71,159.39
+15005739,04/19/2012,"Keller , Collins and Wells",Long Group,63240.53,6324.05,56916.48
+10299181,04/13/2020,Tran-Dunn,Barber Inc,2858.84,285.88,2572.96
+77145709,01/18/2019,"Farley, Hayes and Cooper",Benton Inc,913.45,91.35,822.1
+15715972,11/13/2012,Knox-Snyder,"Wagner, Brown and Moore",3025.0,302.5,2722.5
+78493177,09/01/2013,"Johnson, Patterson and Tate",Stein PLC,362.03,36.2,325.83
+72415673,10/29/2011,Moore and Sons,"Serrano, Willis and Ellison",61568.5,6156.85,55411.65
+61769801,11/01/2018,Moses-Blair,"Smith, Martinez and Mitchell",280.5,28.05,252.45
+95537278,11/10/2019,"Hart, Rios and Williams",Chavez-Wilcox,694.9,69.49,625.41
+25784321,04/08/2021,"Mercer, Castro and Sanchez","Chavez, Allison and Evans",5536.89,553.69,4983.2
+56400315,04/23/2018,"Butler, Tucker and Hernandez","Bailey, Dodson and Campbell",855.68,85.57,770.11
+25388424,12/31/2014,"Ryan, Carey and Gardner",Chen Inc,461.26,46.13,415.13
+92321765,11/19/2016,Clark-Osborn,Perry and Sons,789.2,78.92,710.28
+21257968,03/06/2012,"Williams, Barron and Smith",Smith Inc,2807.08,280.71,2526.37
+73074953,11/10/2015,Soto-Reynolds,Ferguson-Garcia,34501.86,3450.19,31051.67
+34218641,02/25/2017,Ferguson LLC,Reynolds-Mccoy,230.63,23.06,207.57
+92242080,02/18/2014,Hale LLC,Lindsey Ltd,133.23,13.32,119.91
+91287532,06/22/2016,Henson Group,Allen-Ward,203.41,20.34,183.07
+77307465,08/12/2014,"Warren, Henry and Ellis",Moore and Sons,189.99,19.0,170.99
+45767415,05/28/2015,Gallagher PLC,"Douglas, Padilla and Hinton",118.73,11.87,106.86
+36526167,01/05/2013,and Sons,"Mahoney, Bird and Gonzalez",148.19,14.82,133.37
+70722751,11/29/2018,Hall Ltd,Love Inc,59.32,5.93,53.39
+51409570,12/29/2018,Mcguire PLC,"Chase, Mullins and Donaldson",173.8,17.38,156.42
+96272374,05/22/2019,Murphy Inc,"Higgins, Alvarez and Berry",474.02,47.4,426.62
+61852578,07/05/2011,Foley-Alexander,"Smith, Lyons and White",1055.99,105.6,950.39
+97154949,12/27/2015,Vargas-York,"Barber, Arnold and Patton",1512.48,151.25,1361.23
+76533932,10/29/2016,Harrell LLC,Houston-Ortiz,126.23,12.62,113.61
+47156580,11/09/2011,Berger-Dickerson,Bailey Group,131.98,13.2,118.78
+98919360,04/24/2021,"Gonzales, Rodgers and Sanchez","Wright, Yang and Riddle",192.5,19.25,173.25
+84476266,09/18/2017,King-Byrd,Haney and Sons,182.15,18.21,163.94
+42781500,01/19/2015,Parker LLC,"Taylor, Keller and Nichols",53572.82,5357.28,48215.54
+44318912,09/09/2017,Tapia-Smith,Shaffer LLC,6490.81,649.08,5841.73
+96051364,04/28/2020,Jackson Ltd,"Williams, Fowler and Phillips",157929.37,15792.94,142136.43
+45483334,10/04/2019,Davis-Ramirez,Thornton-Henry,227.96,22.8,205.16
+22488149,12/29/2020,Drake Group,"Strickland, Ferguson and Ellis",2953.35,295.33,2658.02
+83917328,04/23/2015,"Matthews, Hendricks and Martin","Weaver, Coleman and Wright",142.25,14.23,128.02
+65051504,07/15/2014,Wu-Brock,"Rodriguez, Myers and Robinson",8448.88,844.89,7603.99
+66506031,05/05/2021,Watson Group,Hill-Dyer,3003.09,300.31,2702.78
+59506052,12/24/2018,Chang-Cruz,Christian-Gardner,5873.9,587.39,5286.51
+38726684,01/01/2012,"Simmons, Olson and Watson",Smith-Jackson,999.22,99.92,899.3
+74898182,10/24/2017,Myers-Holmes,"Jennings, Hall and Mccoy",3899.74,389.97,3509.77
+77545252,04/07/2017,Flores-Lee,Walton and Sons,330.0,33.0,297.0
+67856369,05/27/2020,Pierce PLC,Cochran-Alvarez,2399.0,239.9,2159.1
+61067356,03/28/2012,Rasmussen Ltd,King-Keller,293.4,29.34,264.06
+35797032,10/06/2015,Todd PLC,"Davis, Henderson and Nguyen",940.5,94.05,846.45
+71377614,05/25/2018,Carpenter-Morales,Mathis Ltd,70065.75,7006.58,63059.17
+52661039,06/27/2017,"Ortiz, Alvarez and Davis",Castro-Medina,896.51,89.65,806.86
+57567230,02/20/2020,Andrade Inc,Benson and Sons,1980.0,198.0,1782.0
+83684211,06/19/2016,Lucas Inc,Johnson Inc,101.07,10.11,90.96
+25681210,08/21/2016,Ramos Inc,Wilson-Gibson,54704.84,5470.48,49234.36
+43674884,04/22/2014,Miller-Williams,"Stokes, Cain and Fox",179.07,17.91,161.16
+82308284,04/23/2013,Sullivan-Burns,"Clay, Cook and Nichols",478.68,47.87,430.81
+99004300,09/17/2012,Miles Ltd,Davis and Sons,7425.0,742.5,6682.5
+86339764,07/29/2017,Cruz Ltd,Hunter and Sons,17820.0,1782.0,16038.0
+64690034,09/06/2014,"Saunders, Snyder and Rivera","Martinez, Ward and Martinez",8332.5,833.25,7499.25
+75959628,12/01/2014,"Williams, Matthews and Lewis","White, Chase and Gonzalez",107.09,10.71,96.38
+67156751,07/31/2011,Little PLC,"Moreno, Montoya and Washington",270.64,27.06,243.58
+20290421,06/22/2011,Christensen PLC,"Ayers, Williams and Medina",317.28,31.73,285.55
+58303988,08/20/2016,Deleon and Sons,Howard-Mueller,39935.77,3993.58,35942.19
+23777462,11/04/2016,"Zhang, Hobbs and Bean",Walker-Arias,228.44,22.84,205.6
+25988505,03/23/2015,Clay PLC,Henderson-Stafford,572.0,57.2,514.8
+25600767,10/07/2014,Frank; Blake and Proctor,"Alexander , Williams and Walker",327.53,32.75,294.78
+91125915,01/28/2015,"Fields, Martin and Long",Hicks PLC,3067.3,306.73,2760.57
+69934544,04/17/2014,Spence-Castro,Wolfe and Sons,43.96,4.4,39.56
+35515944,08/28/2014,Schmidt-Alexander,Brown Ltd,1126.13,112.61,1013.52
+12579622,03/09/2013,Paul LLC,"Sanders, Terry and Johnston",3826.88,382.69,3444.19
+74178352,09/03/2014,"Morgan, Moss and Bush",Robinson-Martin,760.48,76.05,684.43
+75073339,04/24/2013,Miller-Terry,Stout LLC,19709.8,1970.98,17738.82
+16253735,09/28/2014,"Powell, Baker and Mills",Grant PLC,6210.89,621.09,5589.8
+66666492,12/05/2017,Walters-Allen,Hurst LLC,276.18,27.62,248.56
+64103969,11/28/2015,Garcia,Powell and Osborne,169.37,16.94,152.43
+77298183,08/23/2013,Ward-Day,Bullock-Garza,575.49,57.55,517.94
+93697303,03/20/2014,"Lewis, Morris and Stanley","Cox, Franklin and Wood",768.51,76.85,691.66
+44273790,07/02/2013,"Anderson, Sanchez and Benitez",Allen-Beard,374.0,37.4,336.6
+36279024,08/18/2014,"Baker , Michael and Martin",Werner-Castillo,1255.17,125.52,1129.65
+11844533,01/28/2013,Sanders-Evans,Morse and Sons,238.11,23.81,214.3
+11442355,01/31/2017,"Mcdaniel, Newman and Williams",Williamson and Sons,9.88,0.99,8.89
+72759914,05/22/2014,Lowery-Pham,"Fisher, Gonzalez and Burgess",66614.44,6661.44,59953.0
+78526775,03/25/2017,"Arnold,",Holder and Armstrong,816.49,81.65,734.84
+93662534,01/11/2014,Jacobs PLC,Bush and Sons,391.59,39.16,352.43
+82200633,04/05/2019,Price-Booker,Campbell PLC,547.76,54.78,492.98
+80937887,04/27/2017,"Bradley, Pitts and Johnson","Garrett, Vincent and Glass",14531.03,1453.1,13077.93
+23152691,08/01/2015,Whitaker Ltd,Stout-Miller,2200.0,220.0,1980.0
+73381889,12/10/2016,"Salinas, Dominguez and Hamilton",Anderson-Bonilla,222.18,22.22,199.96
+57443354,08/16/2013,Griffin-Williams,"Thompson,",2260.5,226.05,2034.45
+25596256,10/14/2020,Choi Inc,"Boyd, Davis and Mason",462.77,46.28,416.49
+33784215,03/24/2018,Hart-Johnson,Martin and Sons,62.46,6.25,56.21
+18309452,03/01/2016,Warren-Morris,Hunt-Hernandez,8470.63,847.06,7623.57
+49166171,02/21/2021,Stanton PLC,Davis-Jackson,43.06,4.31,38.75
+17345626,09/26/2012,"Stewart, Howard and Williams",Hunt Group,3880.81,388.08,3492.73
+79426901,02/09/2015,"Morrison, Hernandez and Hayes",Perez PLC,7390.63,739.06,6651.57
+71433151,12/16/2020,Watson-White,Sanchez Ltd,7260.32,726.03,6534.29
+64770456,10/13/2011,Adams-Johnson,"Boyer, Wilson and Ortiz",2349.03,234.9,2114.13
+87519797,05/13/2013,Navarro Inc,Dawson Inc,410.56,41.06,369.5
+31470773,03/05/2012,"Johnston, Byrd and Hendrix",Inc,559.89,55.99,503.9
+18320628,10/08/2013,Martin Inc,"Roberts, Levine and Chavez",396.0,39.6,356.4
+94588842,06/02/2011,"Ortega, Carey and Morris","Khan, Moore and Peterson",1124.0,112.4,1011.6
+84440315,08/21/2018,Herrera-Mills,Johnson-Simmons,2378.99,237.9,2141.09
+15686725,03/11/2021,"Whitaker, Gray and Green","Davidson,",94435.43,9443.54,84991.89
+77728243,07/10/2011,"Edwards, Harris and Brown",Pearson Inc,51474.0,5147.4,46326.6
+65673716,12/24/2017,Kemp and Sons,Shaffer-Craig,8727.17,872.72,7854.45
+76937754,07/22/2020,Webb-Alexander,"Williams, Davis and Prince",3025.0,302.5,2722.5
+49464905,07/21/2012,Johnson-Higgins,Macdonald-Hampton,2711.4,271.14,2440.26
+27344877,07/15/2019,Branch LLC,Rivers-Williams,480.36,48.04,432.32
+60038342,01/02/2018,Moore PLC,"Gregory, Whitney and Smith",91473.67,9147.37,82326.3
+69490839,12/17/2016,Mccall-Walker,Parks and Sons,879.73,87.97,791.76
+64197871,11/24/2013,"Jones, Hamilton and Johnson","Thomas, Cook and Douglas",919.52,91.95,827.57
+77596491,01/31/2021,"Tran, Hurst and Rodgers",Stephenson Inc,24.95,2.5,22.45
+22083742,03/01/2014,"Smith, Schaefer and Gonzalez",Smith-Petersen,7920.0,792.0,7128.0
+34916768,11/03/2013,Carlson-Caldwell,Bryan-Armstrong,1308.37,130.84,1177.53
+56418581,01/25/2013,Watkins Inc,"Cruz, Nichols and Fischer",43523.4,4352.34,39171.06
+33145095,08/06/2020,Stanton Group,Perez Inc,167.16,16.72,150.44
+59612541,08/24/2016,"Thomas, Gonzalez and Bennett",Flynn-Walton,21089.9,2108.99,18980.91
+42461657,02/15/2021,"Lawrence, Smith and Mccormick",Mckenzie-Rice,237.36,23.74,213.62
+30955348,02/08/2014,Kaufman-Hopkins,"Fox, Munoz and Brown",5256.04,525.6,4730.44
+96609211,03/16/2013,Barrett-Smith,Love Inc,271.12,27.11,244.01
+89305462,08/23/2015,Forbes LLC,Williams and Sons,538.67,53.87,484.8
+26120082,12/29/2012,"Cox, Collins and Fisher",Kelly-Franklin,471.35,47.14,424.21
+61965030,10/11/2016,"Rodriguez, Morales and Rogers",Daniels-Farrell,37.55,3.75,33.8
+91327263,08/30/2012,"Wolf , Smith and Shaffer",Wilson Group,854.7,85.47,769.23
+61942465,08/27/2012,Jones Ltd,"Williams, Kelley and Watts",44.0,4.4,39.6
+94623559,10/08/2012,Mitchell-Gibbs,"Jackson, Ellis and Martinez",280.5,28.05,252.45
+93559969,11/14/2017,Taylor Group,Ashley-Cook,175.98,17.6,158.38
+50047409,08/05/2014,Green Ltd,Brown and Sons,42402.27,4240.23,38162.04
+90118586,08/21/2017,Taylor and Sons,Obrien Ltd,301.54,30.15,271.39
+42981942,09/21/2013,Huerta and Sons,Jones Inc,16.5,1.65,14.85
+89559338,05/16/2012,Henderson-Diaz,Arroyo-Fletcher,3002.98,300.3,2702.68
+21686737,03/19/2014,Parker Group,Brooks PLC,538.0,53.8,484.2
+14878236,04/26/2015,"Hernandez, Coleman and Alvarado",Turner-Green,568.89,56.89,512.0
+33907816,02/11/2013,"Clark, Wolfe and Kelly",Bryant LLC,23917.86,2391.79,21526.07
+48223084,12/05/2018,Rodriguez-Conley,Gregory Inc,335.17,33.52,301.65
+87388122,10/07/2018,Ayers PLC,Tapia Inc,777.14,77.71,699.43
+17794459,10/28/2020,Schultz-Garcia,Melendez-Rogers,29563.09,2956.31,26606.78
+54011206,01/27/2020,Sawyer-Stone,Harris-Mejia,2766.45,276.64,2489.81
+24119502,07/14/2019,Harrison-Pierce,Reeves-Holder,329.91,32.99,296.92
+83505253,05/19/2014,"Cooper, Cox and Hernandez",Reeves LLC,411.18,41.12,370.06
+14037981,04/13/2021,Williams. Moore and Wang,Berg. Lang and Maynard,555.37,55.54,499.83
+94695871,09/05/2020,Matthews-Bailey,Mccarty-Carroll,3960.0,396.0,3564.0
+62788012,03/12/2013,Barker-Fletcher,"Anderson, Webb and Perkins",219.89,21.99,197.9
+35806662,01/27/2021,Fields-Ward,Matthews-Rodriguez,3057.69,305.77,2751.92
+72481334,08/18/2013,Bridges Inc,"Fleming, Hopkins and Ward",1330.97,133.1,1197.87
+75658283,07/07/2017,Jacobs Group,"Robinson, Stephens and Bennett",79.76,7.98,71.78
+47433391,11/23/2018,"Kramer,",Harris and Martinez,428.83,42.88,385.95
+83237973,05/03/2018,Keller-Hahn,Watson-Hartman,81.33,8.13,73.2
+40122783,12/03/2019,"Davis, Jones and Smith",Contreras-Gray,142.02,14.2,127.82
+91059347,12/03/2019,Heath-Ballard,Simpson-Pitts,205.81,20.58,185.23
+98605220,03/17/2016,"Hernandez, Green and Lloyd",Matthews-Roman,166.91,16.69,150.22
+34630909,09/14/2011,"Smith, Campbell and Gonzales",Green and Sons,306.51,30.65,275.86
+70922221,05/30/2021,Vincent Ltd,Miller LLC,42900.0,4290.0,38610.0
+84077104,09/01/2013,Cobb-Burns,Johnson LLC,115.68,11.57,104.11
+58031199,11/11/2017,Ramos-Holt,Bates LLC,8389.96,839.0,7550.96
+28768109,08/24/2015,"Potts, Gray and Tucker",Harris-Harrell,58.07,5.81,52.26
+73316184,01/22/2018,Gates LLC,Shaffer-Levy,251.28,25.13,226.15
+48385116,12/05/2012,Oneill Inc,"Alexander, Gardner and Clark",2755.4,275.54,2479.86
+19898218,06/15/2014,Rogers James and Hansen,Sosa LLC,26.38,2.64,23.74
+46939079,04/26/2018,Thomas Inc,"Clark, Greene and Lewis",42.68,4.27,38.41
+62261351,02/06/2012,Mcdowell PLC,Calhoun Ltd,43.98,4.4,39.58
+59781795,01/12/2017,Rosales-Perry,"Bender, Burgess and King",197.96,19.8,178.16
+64678621,09/06/2014,Sanchez Inc,Becker Group,130.84,13.08,117.76
+66443782,08/21/2011,Rivera Group,Garcia-Williams,9767.56,976.76,8790.8
+53065226,12/23/2016,West-Anderson,"Brown, Wilson and Robertson",58507.0,5850.7,52656.3
+70699664,10/28/2017,Mack-Clark,"Hess, Douglas and Blackburn",2553.02,255.3,2297.72
+35451351,06/28/2014,Martinez LLC,Smith LLC,646.8,64.68,582.12
+97190733,02/11/2013,Johnson-Henderson,Hampton-Singh,307.89,30.79,277.1
+84777898,06/02/2017,Byrd PLC,Palmer LLC,314.62,31.46,283.16
+96503490,03/06/2013,"Wright,",Martin and Carter,16179.9,1617.99,14561.91
+45687667,12/21/2013,Lewis and Sons,Phillips PLC,12378.08,1237.81,11140.27
+86447617,01/11/2020,Ramos Group,Harris Group,2823.64,282.36,2541.28
+57037406,09/06/2015,Martin and Sons,Vargas Inc,4299.96,430.0,3869.96
+94041746,10/16/2011,"Jones, Carroll and Carpenter",Rogers PLC,631.31,63.13,568.18
+87428284,06/17/2015,Grant and Sons,Meza,21.52,2.15,19.37
+11324589,01/02/2019,"Dixon, Allison and Burton",Chavez-Morales,11032.05,1103.2,9928.85
+75299595,06/03/2011,"Cox, Bell and Rodriguez",Jackson Group,272.65,27.27,245.38
+49455197,10/25/2013,Thompson-Webster,Ward PLC,2463.78,246.38,2217.4
+79493856,08/08/2012,Velasquez and Sons,Wilson Inc,197.99,19.8,178.19
+57338979,05/10/2021,Estrada and Sons,Santana-Sherman,15089.59,1508.96,13580.63
+14287592,03/05/2021,"Burns, Figueroa and Hawkins",Compton-Brown,149105.43,14910.54,134194.89
+41942687,09/01/2016,Galvan and Sons,Armstrong-Mitchell,282.59,28.26,254.33
+15855229,03/30/2014,Hanson LLC,Hawkins-Lopez,5823.92,582.39,5241.53
+56479895,08/10/2019,Blake LLC,Flores LLC,493.83,49.38,444.45
+52513212,03/20/2017,"Perez, Pace and Bailey",Martinez. Logan and Peterson,835.99,83.6,752.39
+53766818,05/20/2019,Deleon Ltd,"Daniels, Jensen and Hernandez",287.28,28.73,258.55
+54394190,02/23/2021,"Nelson, Bird and Mendoza",Allen Inc,3695.93,369.59,3326.34
+17945506,08/24/2019,Solis-Grimes,Garcia PLC,147.13,14.71,132.42
+15801054,09/08/2015,Jones-Frazier,"Byrd, Harper and Maddox",270.94,27.09,243.85
+29113910,11/19/2019,Miller-Jackson,"Hurst, Reed and Wright",386.11,38.61,347.5
+91451938,10/27/2018,Webb-Short,Lee LLC,1319.96,132.0,1187.96
+69087856,02/20/2020,Escobar PLC,James PLC,29726.4,2972.64,26753.76
+76702963,10/22/2012,Meyer Inc,White-Daniel,365.2,36.52,328.68
+56576694,11/11/2017,"Johnson, Miller and Stanley",Brown-Schmitt,26.75,2.68,24.07
+27709823,12/11/2012,Kaufman-Wyatt,"Williams, Haley and Ellis",797.23,79.72,717.51
+84231664,04/26/2012,"Waller , Williams and Brown","Mills, Stephenson and Watkins",3340.78,334.08,3006.7
+30126821,11/27/2014,"Stewart, Arias and Nguyen",Holt-Snow,5322.08,532.21,4789.87
+88208084,05/16/2020,"Brown, York and Irwin","Brown, Preston and Wilson",75351.02,7535.1,67815.92
+51385584,11/08/2012,Nelson Ltd,"Garcia, Navarro and Rocha",2804.66,280.47,2524.19
+85265380,05/14/2013,Johnson LLC,Hebert Ltd,833.7,83.37,750.33
+89681299,12/28/2014,Byrd Group,Stone-Gentry,39.6,3.96,35.64
+46916101,04/28/2013,"Ballard, Wang and Keller","Heath, Gonzalez and Henderson",2800.03,280.0,2520.03
+17545286,03/23/2012,Anderson-Bryant,Obrien Group,39000.6,3900.06,35100.54
+91394927,09/04/2018,"Dixon, Trujillo and Evans",Burke-Reynolds,20601.2,2060.12,18541.08
+54795998,04/24/2012,"Williams, Norman and Caldwell","Duarte, Grant and Moran",83.89,8.39,75.5
+50343017,09/07/2020,Hayes and Sons,Christian-Krueger,176.0,17.6,158.4
+62481750,04/03/2014,Jones Ltd,"Pittman, Zhang and Peterson",661.64,66.16,595.48
+75131164,06/13/2020,Gregory-Ramos,"Barrera, Merritt and Rodriguez",691.06,69.11,621.95
+64713590,03/02/2017,Wang-Tran,Larson-Hill,1129.04,112.9,1016.14
+27278750,08/04/2015,Harris-Wright,"Russell,",400.4,40.04,360.36
+26307902,10/05/2015,Moore Ltd,"Johnson, Harvey and Richardson",104.06,10.41,93.65
+97833274,09/03/2014,"Baker, Pearson and Perry","Wilcox, Turner and Porter",440.0,44.0,396.0
+91134042,02/12/2013,"Stone, Lopez and Harding",York-Crawford,102.3,10.23,92.07
+45286327,07/21/2015,"White,",Brown and Martinez,442.93,44.29,398.64
+63395419,06/20/2015,Harris-Scott,Walter-Walters,6935.91,693.59,6242.32
+56987614,07/03/2019,"Campbell, Hernandez and Blankenship",Wright-Lee,296.02,29.6,266.42
+81972673,08/13/2014,Dickerson-Burgess,Baxter-Gonzalez,428.35,42.84,385.51
+96958424,09/14/2012,"Barton, Wright and Peters","Sandoval,",659.98,66.0,593.98
+77404624,10/20/2014,Hayes-Mcdonald,"Sheppard, Guerrero and Castillo",9556.58,955.66,8600.92
+65128151,07/18/2014,"Miller, Wright and Clark","Rogers, Floyd and Smith",75.57,7.56,68.01
+66525750,02/19/2016,Thompson-Smith,Gonzales Ltd,35563.37,3556.34,32007.03
+56379795,10/06/2019,Love Ltd,Lee-Howell,188.31,18.83,169.48
+35603644,04/09/2013,Mejia Ltd,Bailey-Young,57.16,5.72,51.44
+57905164,06/06/2012,"Serrano, Cross and Caldwell",Edwards-Leonard,295.67,29.57,266.1
+39400829,01/12/2012,Smith-Guerrero,Reynolds. Gonzales and Meyer,7096.28,709.63,6386.65
+65643191,07/31/2020,Thompson Inc,Johnson-Alvarez,61.82,6.18,55.64
+23285582,12/19/2015,Harris-Green,Good PLC,38086.73,3808.67,34278.06
+24308198,06/08/2011,Johnson-Franco,Simmons; Simmons and Nguyen,5701.08,570.11,5130.97
+77833987,05/20/2013,Freeman and Sons,Houston Group,129.53,12.95,116.58
+22862792,04/19/2013,Robbins Inc,"Coleman, Casey and Austin",34397.78,3439.78,30958.0
+16273983,04/01/2017,"Reyes, Holloway and Lee",Castillo LLC,819.06,81.91,737.15
+89969473,10/29/2016,Johnson-Martin,"Deleon, Davila and Allen",797.91,79.79,718.12
+72128555,12/25/2013,Obrien Group,Duncan-Davis,732.34,73.23,659.11
+11580833,11/24/2019,"Wood, Simpson and Summers",Tapia LLC,5138.35,513.84,4624.51
+74589240,12/08/2013,Hall-Boyd,Haas and Sons,12973.88,1297.39,11676.49
+81978187,01/17/2013,Padilla-Miller,Johnson Ltd,126.79,12.68,114.11
+99314100,06/25/2014,MichaeÏ; Farrell and Lee,"Collins, Barrett-and Schroeder",6573.33,657.33,5916.0
+68688408,03/20/2016,'Torres and'Sons,Dennis; Levy and Bowen,838850.01,83885.0,754965.01
+13407985,11/22/2013,Nicholson; Miller-and Webster,Mccormick and;Sons,35459.75,3545.98,31913.77
+57986024,10/17/2015,Schmidt LLC,Allen PLë,237.29,23.73,213.56
+46506594,03/12/2012,Porter-Perkins,Castaneda LLC:,1335.86,133.59,1202.27
+44456646,03/21/2015,Austin:and Sons,Delacruz ; Hinton and Mckinney,316.1,31.61,284.49
+98858130,01/28/2021,Dominguez; Jackson and Steele,Rodriguez; Hal and Tanner,442.07,44.21,397.86
+36187296,01/05/2017,Lopez; Murray and Johnston,WhiteËtd,518.8,51.88,466.92
+53551787,08/12/2019,Moore; Holland and;Smith,Schneider Inc,573.61,57.36,516.25
+65809258,10/03/2014,'WestPLë,Lyons_and Sons;,39600.0,3960.0,35640.0
+56908352,01/11/2015,Lozano; Ïang and Smith,Evans; Curtis and Salinas.,188.11,18.81,169.3
+15001300,02/18/2014,Kerr; Ryan and Gomez,"Mason, lfd",529.73,52.97,476.76
+96430839,01/13/2019,Bennett; Chavez'and Vazquez,Alexander-Petersen',24958.16,2495.82,22462.34
+37877758,07/02/2014,Holmes-Whitney,Jordan;Jones and Rodriguez,43018.47,4301.85,38716.62
+33102457,09/18/2018,Harris LLë;,Pierce; Bush and Jones,18281.24,1828.12,16453.12
+65028137,01/03/2014,Johnson; 'Barrett and Kng,Townsend-Mitchell,98.95,9.9,89.05
+51295021,01/05/2017,Sims-@lson,Martinez-English,8415.08,841.51,7573.57
+44848471,03/26/2021,Proctor; Levy:and Willis:,'Roth;iMorrisand Schultz,838.68,83.87,754.81
+32830026,12/20/2014,'George;Casey and Harris,Stewart; Fields and Scoft,44807.76,4480.78,40326.98
+54661411,07/29/2020,Fitzgerald Group',Powell-Floyd,43500.0,4350.0,39150.0
+58379529,05/31/2011,Daton; Chambers and Howard,Tannerilnc,2667.91,266.79,2401.12
+20434959,12/20/2011,'Garrett; Gonzalesiand Hurley,'HolÏoway; Stanton and Dunn,29.67,2.97,26.7
+10942693,06/13/2018,'Coleman Inc;,Lopez-Garcia,218151.66,21815.17,196336.49
+97388190,12/13/2016,'CookËtd,Pierce Inc,329.84,32.98,296.86
+60456703,09/01/2016,Hines;Ëtd,'Brown 'Ëtd,2120.0,212.0,1908.0
+78605417,08/07/2017,'Campos LLC,Wilson-Hernandez,2179.92,217.99,1961.93
+61669642,11/12/2013,'Carter Ïnc,Torres; Sutton andWeeks,151.38,15.14,136.24
+37060863,01/30/2021,Floyd-Figueroa:,Torres and Sons;,1393007.51,139300.75,1253706.76
+35593328,06/08/2011,'Cruz-Carter,Alexander-Arias,2731.78,273.18,2458.6
+74980573,44-98-4907,'WestGroup,'Zimmerman and Sons,191.26,19.13,172.13
+71999960,10/13/2017,'Cooley; Robinson andLewis,Chapman,12288.0,1228.8,11059.2
+19608758,06/25/2016,'Whitaker-Galloway,Adams; Vaughn and Hebert,12203.09,1220.31,10982.78
+69875170,07/18/2014,Davis; Thomasiand Larson,'Romero Inc,5176637.91,517663.79,4658974.12
+86736203,05/20/2013,Potter:Gordon,Salinas Ltd:,15574.12,1557.41,14016.71
+37107781,07/29/2012,Williamson;-Hernandez,Lee-Burnett,2549.93,254.99,2294.94
+12323459,08/04/2013,'Wright;;Gonzalez and Gomez',Moore-Scott:,81.68,8.17,73.51
+34967709,01/16/2018,Burns; King:and 'Serrano,Bryant-Wal_,549.98,55.0,494.98
+76778037,03/15/2021,Wilson-Todd,Smithand Sons:,2119.96,212.0,1907.96
+96947403,10/09/2011,Frazier-Rose;,Cruz LLC,529.78,52.98,476.8
+26700559,01/11/2018,Martinez PLG,Harrison and Sons,342.87,34.29,308.58
+53553822,07/24/2012,Lee-Brown,Bass; KelÏy and Barnes,23399.04,2339.9,21059.14
+12590251,01/17/2016,Harrison; Tucker:and Choi,Logan-Rodriguez,2034.5,203.45,1831.05
+36033621,04/18/2017,Walton PLë,Mitchell and Sons,243.71,24.37,219.34
+32283117,11/05/2015,'Chapman:Johnson,Diaz andSons,73.76,7.38,66.38
+69703455,02/06/2014,Anderson Group,Hendricks; Hart:and MiÏÏer,12209.98,1221.0,10988.98
+17290430,05/27/2013,Hodge-Stokes,'Hamilton Ltd,14832.92,1483.29,13349.63
+13367493,02/21/2012,'Terry; Crawford and Vega:,Martin:Schmidt,494.89,49.49,445.4
+89299747,04/14/2018,Jones; Davis and Moses;,Cox LLC,389.0,38.9,350.1
+93219493,05/16/2019,James PLC,Bryat-Tavlor,1140.91,114.09,1026.82
+80273553,11/26/2012,"'Cohen, Saunders and Chapman",Conway and Burke;,32.83,3.28,29.55
+99106655,06/12/2017,Harris and Sons,Thomas-Vazquez,44682967112.75,4468296711.28,40214670401.47
+60665075,01/15/2018,Martin; Graham and Newman,Jennings; Baldwin and Collins,84314.78,8431.48,75883.3
+91817064,12/26/2016,Maldonado Inc,Walton; Smith and Vasquez;,49.76,4.98,44.78
+74576933,02/20/2018,'Williams-Odom,Torres ltd,721.73,72.17,649.56
+18975369,05/26/2021,Padilla; Mccarthy and Gonzales,Parker-Fowler',154.0,15.4,138.6
+16773532,04/30/2020,White; &oung andJohnson,Wheeler; Lopez and Watts,4919.84,491.98,4427.86
+25194747,05/19/2018,'Castillo:Jones,Preston-Webster',152.87,15.29,137.58
+77668740,01/02/2016,Ryan; Garcia and 'Gregory,Hopkins; Gonzales;and Mccarthy,2.19,0.22,1.97
+94166183,08/24/2019,West-Hodges,'SimmonsInc,21.56,2.16,19.4
+55149610,02/23/2012,King;PLC,'Parker-W;lliams:,2527.0,252.7,2274.3
+48190115,02/15/2013,'Wilson; 'Sanders:and 'Smith:,Medina-Robinson,1250.75,125.08,1125.67
+45234802,09/06/2013,Williams: Burns,Richards;Lester,1573.95,157.4,1416.55
+72929361,06/29/2020,Dawson:Strickland,Hobbs:Stevens;,824.5,82.45,742.05
+58051696,11/05/2019,Johnson; Buckley and Terry,'PaÏmer;Chan:and Salazar',81.21,8.12,73.09
+98852451,09/02/2019,Peterson LLC;,Patterson; Pierce and Fuentes:,3773.85,377.38,3396.47
+72024579,01/25/2021,'Green-Snow,Fecnandez; Allison and Rodriguez;,179.75,17.98,161.77
+32530472,08/27/2015,'Cooper-Fox,Williams-Lucero,5170.0,517.0,4653.0
+22132714,05/08/2020,Jordan-Cohen,'Petersen ËËC,60721837027.48,6072183702.75,54649653324.73
+61874671,07/26/2018,'Gonzales-Faulkner,Garcia:jones,312.93,31.29,281.64
+32357396,04/19/2020,'ObrienInc,Becker'ËLC,57071.42,5707.14,51364.28
+15288019,09/07/2014,Fernandez Ltd,Wilson-Wilson;,21.71,2.17,19.54
+31293737,12/15/2020,Nunez Inc,Alvarez:Inc',408.66,40.87,367.79
+69556867,02/14/2017,Houston Group,'Harding Inc;,1082.31,108.23,974.08
+69062791,02/16/2021,'Torres Group:,Parker-Lam,2111.67,211.17,1900.5
+43066287,12/03/2011,Lewis Meyer,Wi'liams; Rowland and Lee,348.18,34.82,313.36
+56967329,05/18/2013,Phillips; Bennett and Flores,Archer-Harper;,154.7,15.47,139.23
+62256280,11/08/2020,Myers Inc:,Cook-Smith:,2700.0,270.0,2430.0
+25687531,01/10/2012,Moore;Gallagher and Villanueva',Jones; Andrade and Roth,1125.0,112.5,1012.5
+87734908,12/19/2019,'Chase; Green and Bailey,'Buckley; wright and Chase,6.58,0.66,5.92
+10060256,12/22/2013,Kim-Davenport,Baker-Dixon,500.24,50.02,450.22
+40259650,06/08/2019,Medina Ïnc,Mills Inc,154.1,15.41,138.69
+25532811,07/07/2016,Sandoval-Mckenzie,nindsey and Fox,3541.78,354.18,3187.6
+41884162,12/21/2016,Weaver Ltd,Christlan-Taylor,32.83,3.28,29.55
+57696752,10/03/2017,Lopez-Smith,Rodriguez; 'Grant and Green,26235.2,2623.52,23611.68
+49360354,05/03/2017,Armstrong Inc,"Yu, Williamsand Barry",535.84,53.58,482.26
+61479635,07/02/2018,Relley-Thomas.,Green; Kellÿ and Matthews,81.98,8.2,73.78
+70184923,08/15/2020,"Holland; BelÏ,and Jackson;",Gonzalez Inc;,898.72,89.87,808.85
+94786467,11/19/2013,'Campbell-Thomas,Gordon PLC,7708.25,770.83,6937.42
+24342647,33-70-8828,Davis; Evans and; Cooper,Stephens-Goodman,1467.18,146.72,1320.46
+62801471,10/15/2013,Brown and 'Sons,'Ramirez-Tran,4675.0,467.5,4207.5
+76229289,12/04/2018,Rodriguez and Sons:,Lucero-Brown,5664.9,566.49,5098.41
+38173030,12/17/2018,Short-Dixon,Smîth; Hebert:and 'Smith:,5643.98,564.4,5079.58
+92395596,10/03/2011,Rodriguez; White and Hernandez,Young Inc:,2.19,0.22,1.97
+73459321,11/19/2013,Hernandez; Ënglish and Yoder:,Manning; Parker and Fleming,495.3,49.53,445.77
+22393723,05/22/2018,Henderson Group:,Brown-Taylor,235.79,23.58,212.21
+72761554,11/12/2014,Phillips-Bailey,Johnson; Smith and Adkins,5439.26,543.93,4895.33
+60605668,09/27/2017,Foster-Beard,'Henderson and Sons.,45797.0,4579.7,41217.3
+90188228,03/28/2016,Baker-Smith,Lozano;Lindsey',353.66,35.37,318.29
+57290992,10/03/2011,Adams: PLë,Johnson; Daniels and Ramirez,64161.23,6416.12,57745.11
+98788913,11/15/2014,Salazar-Zavala;,'Ball and'Sons,465.17,46.52,418.65
+16o21510,12/21/2014,WestËLC,Flowers-Medina',342.03,34.2,307.83
+54299574,11/20/2013,Blankenship Inc,ürtega-Ramos:,41713.15,4171.32,37541.83
+40700258,12/27/2013,Maxwell Inc,Schmidt; Brooks-and Petersen,514.02,51.4,462.62
+20012449,04/22/2013,Jackson Ltd,Combs Inc,360.58,36.06,324.52
+26622011,01/08/2020,'Campos-Hawkins,Bird-Mccormick,986.7,98.67,888.03
+91296589,09/04/2019,'Wagner; Jensen and,'King Inc,1517.95,151.8,1366.15
+33270121,10/03/2019,Cross; Pearson:and Murillo,Francis; Baker and Nunez,40.94,4.09,36.85
+85238418,05/03/2012,Spencer Group,Burgess Ltd,178.83,17.88,160.95
+94772624,03/01/2015,Smith-Strickland,Goodman; Rogerssand Willams,300.55,30.06,270.49
+84752922,10/16/2013,Patrick; Strong 'and MilÏer,Hernandez and Sons.,11028.39,1102.84,9925.55
+93053660,10/09/2014,James LLC,'Barnes ËLë,375.04,37.5,337.54
+68766191,09/26/2012,'Campbell LLC,Ellison-Simpson,3717.66,371.77,3345.89
+59090855,04/03/2019,Robertson;Anderson,'Kelly LLC,1406.55,140.66,1265.89
+28248186,06/03/2018,Robinson Group:,'Barton-Higgins,3959.83,395.98,3563.85
+72869097,03/23/2021,Pierce; Barber-and Howard',Johnson-Jacobson,701.72,70.17,631.55
+33035917,11/26/2017,Harris Group,'Hodge Inc,9008.14,900.81,8107.33
+83642064,10/17/2020,Sanchez; Richards:and James,Burns Watts,850753167542.76,85075316754.28,765677850788.48
+22956460,06/26/2019,'WelchPLC,Wright; Aguirre and Harper,5237.99,523.8,4714.19
+47037480,09/03/2012,Fernandez-Evans:,Ruiz-Cowan,7837.98,783.8,7054.18
+13891625,10/14/2017,Marshall-Mullins,Chang; Moore and Faulkner,7034.27,703.43,6330.84
+96569585,04/17/2020,'Walker; Andrews and Leblanc,Meadows-Young,274.42,27.44,246.98
+60022910,03/21/2018,Burch PLG,'Robinson:Osborne:,49.77,4.98,44.79
+73144550,01/31/2012,"Mcdowell; Odom:and Crosby""",'Rodriguez-Sherman,213.93,21.39,192.54
+41250328,08/25/2017,'Williams; Brown'and Mcmillan,George-Johnson,891.0,89.1,801.9
+88351693,09/01/2014,Johnson; Reynolds;and Potter,Taylor-Moore,451.0,45.1,405.9
+65345089,12/24/2020,Roberts Group,Whitaker-Kelly,2395.52,239.55,2155.97
+10737107,07/20/2012,Thompson; Evans:and Parker,Harrison LLC;,66.99,6.7,60.29
+57416834,10/14/2020,Hicks-Miller,Mcbride-Romero,74294.55,7429.46,66865.09
+86164702,05/15/2020,Peterson; Hester and Mckee,'Hernandez; Wrighf and Pena,714.95,71.5,643.45
+53221040,12/26/2014,Preston Inc,Mathews-Harrison,3140.4,314.04,2826.36
+36051373,04/07/2015,'Cervantes;Carpenter and Morse:,HolÏand; Lee and Kline,9835.41,983.54,8851.87
+87454899,01/18/2014,Brown and 'Sons,Flores and Sons,274.95,27.5,247.45
+77169807,05/13/2018,Flores; David'and Fleming,Wi'liams Group,44.0,4.4,39.6
+61782695,05/15/2017,Anderson; Brownand Thompson,Silva; Warren;and York,73824.49,7382.45,66442.04
+38510682,09/05/2011,Solomon-Murray','Sanchez Inc,743.58,74.36,669.22
+61527431,08/24/2016,Mckay Inc,Giibert; Guerrero andJohnson,938.1,93.81,844.29
+83091868,05/17/2016,Roberts PLC,Jones; Frazier and' Banks,25068.19,2506.82,22561.37
+44337721,05/02/2017,'Carlson Ltd',Dorsey; Gomez and;Chen,406.23,40.62,365.61
+73783721,10/22/2011,Wood; Nichols and Perry,Moore-Banks,416.5,41.65,374.85
+52701374,06/29/2018,Daniel Group;,Sheppard; Snyder'and Solomon,104.97,10.5,94.47
+61809225,10/24/2015,Ellis-Thomas,Garcia; Ltd,16121.5,1612.15,14509.35
+79990560,05/09/2016,Stephens; Lopez;and Ramirez,Sosa-Jackson,8134.97,813.5,7321.47
+91781923,03/09/2013,Barry-Roberts,'Lopez;PLC,68198.39,6819.84,61378.55
+49900465,12/23/2014,Fleming and Sons,Green; Benson and Clark,205.21,20.52,184.69
+33299774,10/24/2015,'Garcia; Avery'and Hernandez,Dennis:ËLë,1932932897.79,193293289.78,1739639608.01
+50027163,02/24/2012,Mendez; Gibson:and Shaffer,HiÏÏ; Cortez'and,10865.23,1086.52,9778.71
+24826419,08/12/2018,Herrera PLC,Vincent:ërawford,91.01,9.1,81.91
+92059706,04/28/2017,Archer; Davis and Hudson,Barton; Decker and Ferguson,3838.87,383.89,3454.98
+36268429,12/09/2013,'Graves; Huff and Taylor,'Kennedy; Murphy and Park;,2790.7,279.07,2511.63
+30885203,03/28/2020,Shepard 'PLC,Mayszand Sons:,355.07,35.51,319.56
+49848653,05/15/2018,Edwards; Smïth and Foster,Chapman; Bakervand Allison:,161.94,16.19,145.75
+44910862,03/19/2017,PottsÏLC,Everetf,255.38,25.54,229.84
+85930211,08/02/2012,'Torres; Martin and Robinson,Jackson;Group.,24038.28,2403.83,21634.45
+62472177,11/27/2018,'Crosby-Cox,Anderson-Scott,81508.24,8150.82,73357.42
+71490900,11/01/2013,Hurst:Ltd,Wi'leams LLC:,1549.5,154.95,1394.55
+57770024,12/12/2020,'Thompson-Miller,Lopez,8820.75,882.08,7938.67
+41290662,08/31/2014,Steele   Trujillo;and Becker,Hernandez PLC,386.05,38.61,347.44
+60991397,02/25/2021,Blair ËLë,Gomez; Hall and Boyd,416.5,41.65,374.85
+28488969,01/04/2019,ReidËtd,Maldonado:Berger,113938.41,11393.84,102544.57
+96382825,05/03/2018,'Cain;Thomas:and Best,Howard Ltd,17672.06,1767.21,15904.85
+29864689,04/09/2021,'Greene: Plë,Russell ËËC,4207.75,420.78,3786.97
+69167020,10/03/2020,'Green;:Philips and Washington,Gibson PLC,1151.79,115.18,1036.61
+53543863,07/09/2020,'Cohen LLC,Mclean-Chaney,2119.98,212.0,1907.98
+68800500,07/14/2013,Scott; Long'and Smith,'Russo; Schroeder and Hanson:,538.73,53.87,484.86
+68378638,10/11/2018,Lewis Moyer,Benson-Marshali,698.89,69.89,629.0
+17599610,10/11/2013,Brown; Loweryand Sandoval,Nash; Benitezand Johnston,414.82,41.48,373.34
+34855339,03/09/2020,Alexander-Valenzuela,Reyes-Sampson,95.22,9.52,85.7
+15318030,05/10/2012,'Cantu; Livingston and Baker,Mosley; Ortega;and Lynch,4228.29,422.83,3805.46
+20591219,01/12/2019,Schneider; Aguirre and Dennis,'Black-Jackson,1721.01,172.1,1548.91
+57168941,10/19/2020,Sullivan Group,'Brown 'Ëtd,1320.0,132.0,1188.0
+94959966,03/14/2013,'Cordova; Guecrero andWhite,Underwood; Ryan and Kelley;,155.67,15.57,140.1
+68350338,04/25/2012,Mendoza-Gonzalez,Chapman; Scott and Jennings,9053.23,905.32,8147.91
+31045620,05/03/2021,Hardy PLC,Cox LLC,1854.4,185.44,1668.96
+87695069,06/28/2014,Ballard; Hale and Humphrey,Tran; 'Hernandez and Ruiz;,210.86,21.09,189.77
+70231143,10/29/2012,Hanson Ltd',Gibson-Prince:,132000.0,13200.0,118800.0
+43494216,10/31/2015,Austin-Mcmillan',Lopeziltd,48945359271.71,4894535927.17,44050823344.54
+39912751,12/27/2018,Friedman-Williams,'Kennedy; johnson:and Evans;,55217.76,5521.78,49695.98
+44195807,07/09/2014,'Costa; !nc,Weaver-Russeli,19.22,1.92,17.3
+49153414,03/25/2019,Ingram-Mcclain',Owen Inc',47270.98,4727.1,42543.88
+90042261,05/29/2012,'Weiss PLC,Garcia; Bates:and Romero,726.52,72.65,653.87
+92554836,05/09/2016,'@neilï LLC,'Hawkins; Gomez:and Moon,74.8,7.48,67.32
+89790497,10/02/2020,'Campbell; Chavez and Reynolds,'Rodriguez-Morgan,127.31,12.73,114.58
+71439588,02/08/2021,'Clayton LLC,'Bailey-Adams,241.95,24.2,217.75
+78321725,06/21/2015,Flores and Sons.,Ross-Fernandez,216.76,21.68,195.08
+12198664,03/29/2014,Mason PLC,'Burnett:Roy,515.83,51.58,464.25
+81384146,01/24/2015,Long; Craig and Ford,Golden PLG,356.68,35.67,321.01
+89876179,04/14/2014,King;Ïnc,"Leonard,ÏLC",237.6,23.76,213.84
+47486295,05/24/2021,Smali Ïnc,Curtis-Wiggins;,907.4,90.74,816.66
+72591450,05/13/2012,Bishop; KeÏley and Wright,Allen; Murrayand Carroll,5283.18,528.32,4754.86
+31447231,06/18/2017,SelÏers; Marsh and Cabrera,English-Sanchez,88352.28,8835.23,79517.05
+49593532,10/01/2013,Lee Group,Garcia; Sanchez:and Marshal,5364.17,536.42,4827.75
+11460594,04/09/2016,Reyes:Ellis:,Walsh-Pearson,638.57,63.86,574.71
+50846623,01/30/2016,Hood; Andrade: and Kim,Browning Ltd,120.99,12.1,108.89
+99935945,03/19/2014,Fox-Reeves,Myers PLC,1226.44,122.64,1103.8
+68094256,02/18/2016,JohnsonËËC,'Briggs Inc,3221.63,322.16,2899.47
+63959029,09/29/2020,'Tapia-Cline,Arroyo-Cobb,81307.53,8130.75,73176.78
+36854240,02/12/2016,Jackson PLG;,Martinez Inc,2135.0,213.5,1921.5
+42760323,09/23/2020,Martin-Butler,Patterson; 'Garza and 'Àdkins:,25329.96,2533.0,22796.96
+67117171,01/27/2021,'Gilmore;Brady and Carter,Phillips-Moreno,172.22,17.22,155.0
+74467550,04/04/2017,Jordan-Morse,Johnson; Brown and Chapman;,9.0,0.9,8.1
+18001647,03/21/2013,Jones-Morris,Boyle-Bowman,49.76,4.98,44.78
+82017885,01/20/2012,Porter PLC,Webb;Bradshaw:and Keller',930.85,93.09,837.76
+82786776,09/26/2018,Skinner-Molina:,'Brown 'Ëtd,162.72,16.27,146.45
+68899128,10/15/2013,Dominguez LLC,Werner; GIlmore and Martin,21053.99,2105.4,18948.59
+44649974,11/27/2012,Herrera-Hamilton,Lopez:and 'Sons,2897.85,289.79,2608.06
+57475368,06/19/2020,Hayes-Sanders,Warren; Campbell and Cohen;,1339.82,133.98,1205.84
+47725399,05/14/2013,'@lson; Holt and Burton,Pope; Yang and FarÏey,2965.47,296.55,2668.92
+95163776,07/10/2016,Banks_Group,Ellis Group,731.23,73.12,658.11
+28428192,07/16/2015,'Gray-Dean',Mills; Camposiand Freeman:,5841.25,584.12,5257.13
+80489404,12/21/2013,'Gonzalez LLë,Nelson PLë,470.92,47.09,423.83
+12459784,08/19/2020,Smith;Johnson and Ramsey:,Russell-Cruz,162.79,16.28,146.51
+40703416,12/27/2015,Henderson_,Baker andJohnson,427.15,42.72,384.43
+24327499,11/28/2017,White; Vard and Esparza,Johnson-Rodriguez,8719208.48,871920.85,7847287.63
+22883270,06/20/2018,'Cox;;Garcia and Briggs:,JordanËLC,24375.0,2437.5,21937.5
+41888239,08/11/2018,Snyder-Singleton;,Stewart PLC:,26594.14,2659.41,23934.73
+46920651,11/15/2015,Powell Ltd,Clark; Brown:and Jones:,425.26,42.53,382.73
+30231187,07/22/2011,Smith;Johnson and Cannon,Sanchez-Wilson,129.91,12.99,116.92
+23882917,03/29/2014,Hawkins PLC,Lopez; Beard and james.,5161.96,516.2,4645.76
+43437889,12/06/2019,Smith; Jennings and Daugherty,Gallagher LLC,5871.27,587.13,5284.14
+97781335,12/21/2018,Mccormick; Hendricks and Powers,'Poole; Hood and Landry,42900.0,4290.0,38610.0
+39510474,08/24/2018,Salinas Inc:,'Bailey Ltd,47.28,4.73,42.55
+90418276,09/06/2016,Robinson; Noble and Hayden,Ramirez; Riggs and Rosario,7641.32,764.13,6877.19
+42321277,03/04/2015,Brady-Mills,'Ewing-Ÿoung,846.9,84.69,762.21
+83876203,03/29/2019,Hamilton; Schmidt and Graves,Rodriguez; Davis:and Lee,280.32,28.03,252.29
+26413291,01/17/2019,Morales:Snyder,Mejia; Lopez and Jones,78.58,7.86,70.72
+92354720,07/05/2018,Delgado; Smith'and Austin,Randolph Inc,565.0,56.5,508.5
+87588849,07/05/2016,"Byrd, GouÏd and Hill",West-Byrd',486.6,48.66,437.94
+23993628,05/29/2012,'Campos LLC,Contreras: Torres,125.25,12.53,112.72
+90834323,07/27/2011,'George and Sons:,Burgess; Hoover and Ho:,213.2,21.32,191.88
+13187294,10/08/2013,'Cook;; Schwartz-and Phillips:,Lopez Group:,111.0,11.1,99.9
+67300087,03/16/2018,Dean LLC;,'Barrett-Harris,42037.22,4203.72,37833.5
+13886485,11/24/2013,'Chan-Becker,Mitchell LLG,48991.18,4899.12,44092.06
+35992997,02/01/2017,Anderson Inc:,Clark:Herring,33651.62,3365.16,30286.46
+87958388,04/11/2016,Robinson and Sons,Jackson-Gardenas.,5101.77,510.18,4591.59
+30933703,03/08/2019,'Wood; Simmons andSchwartz;,Villa; Davis:and Middleton',45.05,4.5,40.55
+87655538,12/16/2018,'Gibson; Wells and Taylor,'Roth;'Key and Hubbard,853.56,85.36,768.2
+51300355,03/28/2012,'Williams Ëtd,'King-Johnson,570.82,57.08,513.74
+98396639,02/27/2012,Mullen-Smith,Crawford PLC,18614.34,1861.43,16752.91
+51594396,12/10/2016,FordÏtd,Duffy-Lawrence,5048.18,504.82,4543.36
+48765740,06/22/2017,Avila Inc:,Bowman:Davis .,631.99,63.2,568.79
+95825613,04/15/2017,Johnson; Ëtd,ëarter; Mueller and 'Clark,416791.42,41679.14,375112.28
+76724637,07/10/2017,Harrell; johnson and Thompson,Mora and;Sons,418.84,41.88,376.96
+54329016,01/18/2012,Brooks Inc,Davis-Greene,929.89,92.99,836.9
+50405163,04/16/2020,Shah; Parsons and Shea,Navarro Inc;,2786.95,278.69,2508.26
+13026595,01/26/2017,Ryan:LËC,Thompson-Wright;,6608.91,660.89,5948.02
+72196558,05/06/2013,'Watson PLG;,'Bell-Newman,126.9,12.69,114.21
+18212068,06/10/2014,Johns LLë;,SmithPlë,18799.98,1880.0,16919.98
+37959814,07/12/2013,Moore; Wells and Wilson,'Hopkins-Moreno;,5662.36,566.24,5096.12
+83842319,05/12/2014,Robinson; Nielsen and Newman,Mcdonald Inc;,60.45,6.05,54.4
+58715920,01/05/2015,Adams-Kelly,Moore Inc:,17445.25,1744.53,15700.72
+15691351,05/10/2015,Haynes-Robles,GarzaiLÏC,43195.6,4319.56,38876.04
+87301946,02/23/2012,"Baker,",Meyers:and Diaz,9091.2,909.12,8182.08
+25844703,07/09/2013,Kim Ltd,'Steele PËë,8514408.2,851440.82,7662967.38
+94067363,03/21/2017,Stafford; Reynolds andHood,Vazquez-Tucker:,148.44,14.84,133.6
+52316398,06/03/2012,Moore-Hughes,'English Inc,8711633.66,871163.37,7840470.29
+60416276,04/01/2016,Hodge PLC,Juarez PLC,600.15,60.02,540.13
+50712639,01/10/2021,Smith; Blackburn:and Barton,Harris-Barrera,208.5,20.85,187.65
+41893391,08/08/2015,Moore:and 'Sons:,Charles; Vazquez'and Fernandez',1307.46,130.75,1176.71
+20369343,02/19/2021,Richards-Alexander,'Rhodes-Wright,82.23,8.22,74.01
+37995856,06/05/2017,Arnold; Mercer'and Shelton,Turner-Lee,87.98,8.8,79.18
+45279263,02/18/2013,Anderson Ltd,Sanchez; Watson and'Turner,82.01,8.2,73.81
+12492197,07/05/2020,Holland-Austin,Evans-Martin,1203.93,120.39,1083.54
+61231490,03/06/2012,Rivers-Martin,Escobar-Johnson,181.34,18.13,163.21
+32177071,04/12/2017,Rirby PLC,'Nelson Inc,103.92,10.39,93.53
+77522687,05/14/2019,Smith; Page;and Ross','Powers LLë,43183.99,4318.4,38865.59
+52786363,06/11/2011,'Thomas:Moore',Villanueva:Gonzalez,25.5,2.55,22.95
+40046347,07/28/2011,'Campos-Cooper,Schne{der; Carr'and Vazquez,130.83,13.08,117.75
+33085665,11/07/2011,Rose-Brown:,McclainPLC,930.85,93.09,837.76
+29075921,05/24/2021,Rosales-Krause;,May LËC,19800.0,1980.0,17820.0
+92564069,09/14/2018,Brown; Werner and 'Smith',HolÏandiPËC,92.31,9.23,83.08
+98914713,01/13/2012,Beli PLC,Mathews Group;,395.08,39.51,355.57
+93128666,68-72-0042,Boyd-Freeman,Cardenas-Young,95.85,9.58,86.27
+67743685,01/24/2018,'Cooper; Wilson and;Tran','Reed; Hall and Brown,247.84,24.78,223.06
+74221189,10/26/2015,Perry Inc,Caldwell-Jordan,262.77,26.28,236.49
+27166082,09/29/2020,'Webb-Oconnor,Jones; Anderson 'and Santana,96493153467.77,9649315346.78,86843838120.99
+91851148,11/08/2015,Freeman; Carter'and Peterson,Ryan-Harrison,760.1,76.01,684.09
+27006132,09/18/2017,'Vasquez; May and'Lewis,White; Hayes and Blackwell',5289.89,528.99,4760.9
+83299043,06/24/2019,'Clayton Inc,Joseph and Sons,2844.93,284.49,2560.44
+59977720,06/16/2020,Long LLC,"Long, Nguyenyand Anderson",331.78,33.18,298.6
+65863078,03/16/2017,Mejia-Garcia,Mcmahon-Shelton,1675.82,167.58,1508.24
+32762320,12/04/2016,Harris-Thomas,'Santos PLë,129.6,12.96,116.64
+43292704,06/20/2015,Bal*-King,Stewart-Moyer,107680.75,10768.08,96912.67
+17945455,04/08/2018,Elliott-Clark,David Ëtd,25561.57,2556.16,23005.41
+74330913,10/22/2017,'White Jackson,Wilson-Hanson,3429.56,342.96,3086.6
+65123866,11/20/2012,Potts: Pittman and Beck',Garcia;Perkins:,913.65,91.37,822.28
+27405523,03/24/2018,"'Case, 'Mccarthyand Dean",'Peterson-Crane,120.62,12.06,108.56
+25210895,05/14/2019,Lyons Inc,Watson:BÏanchard,89.06,8.91,80.15
+64994538,03/12/2017,Martinez Group:,'Stanley-Green,8555.56,855.56,7700.0
+90290650,04/24/2018,Ramirez; Miller and Morris,Walker; Patterson 'and Ëvans:,2843.46,284.35,2559.11
+37598290,09/04/2016,Beck; Martin:and Jones:,'Kent;:Russell and Dixon,3255.91,325.59,2930.32
+68963398,01/16/2017,'Tucker:Shaw,Trevino:Sanders,99.88,9.99,89.89
+63028625,02/19/2019,'Cummings;Lynn and Moran','Barker LLC;,2089.91,208.99,1880.92
+77980602,05/07/2017,'Cohen-Fleming,Hoffman-Foley,314.27,31.43,282.84
+48131301,11/05/2019,'Williams; Boonesand Allen,Strickland and Lawson,2194.5,219.45,1975.05
+68456767,07/25/2020,Johnson:Smith,Parker-@rtiz,24.7,2.47,22.23
+94006791,09/10/2012,'Todd;Green and Jackson,'HolÏand; Griffinand Coleman;,841.44,84.14,757.3
+80871648,02/18/2013,'Yang-Pierce:,Wilson-Martinez,418.9,41.89,377.01
+46460686,12/23/2017,"Barnes, Parksand Jenkins",CaldweÏi; Whitehead and Schwartz,18471.6,1847.16,16624.44
+51335214,03/27/2015,Rivera Group;,"Malone; Wilson,and Carson:",204.27,20.43,183.84
+64855498,08/01/2019,Johnston-Douglas,Thompson Ltd,1.09,0.11,0.98
+67973203,09/03/2012,Brown-Russell,'Rodriguez Group;,350.24,35.02,315.22
+55623924,03/13/2015,Johns-Brown,Lopez;lnc,4739.91,473.99,4265.92
+63279232,04/24/2017,AÏÏen; Gibbs_and Holmes,Jones-Black:,328.2,32.82,295.38
+36433509,03/29/2021,'Gutierrez LLë,"'Miller, Myers_and Bean",42.76,4.28,38.48
+90853270,03/04/2013,Ünderwood; Rowe and Peterson,Anderson LLC,989.67,98.97,890.7
+67103708,01/20/2020,"French, PL]",Hernandez Group,43.96,4.4,39.56
+22809328,12/27/2011,'Villarreal-French,Pope-Garcia,2332.83,233.28,2099.55
+15883673,05/20/2012,Hardin and Sons:,'Raymond; Bennett and Franklin:,176.0,17.6,158.4
+76098038,08/20/2012,Kennedy-Odonnell,'Hinton LLC,169.25,16.93,152.32
+24206086,05/24/2012,Hall; Hancockand Holt,Weber-Roy,8.8,0.88,7.92
+22019496,03/14/2012,Barron:Rodriguez,Cruz; 'Navarro and Brown,219.76,21.98,197.78
+31838082,10/19/2013,Howe;'Evans and Velazquez,Lewis; Hansen 'and Martin,191.76,19.18,172.58
+76619276,11/16/2011,Balley; Adams_and Pacheco',Morgan Ltd,2129.9,212.99,1916.91
+37066060,05/07/2019,Fisher LLC,Nixon Ltd,1599.89,159.99,1439.9
+94027975,07/22/2014,Johnson; Williams and Melton,Taylor-Levy,87.96,8.8,79.16
+73164326,07/13/2012,Larson-Freeman,Meyer; Horne andHartman,3794.95,379.5,3415.45
+14845988,10/25/2017,'Taylor; Chen and Hooper,Porter-Martinez_,1505.88,150.59,1355.29
+25078556,01/09/2015,'Valencia-Pearson,Lambert PLë,1209.13,120.91,1088.22
+44909511,02/14/2015,'Garcia-Butler,'Burns;Ëtd,910.88,91.09,819.79
+29378439,09/16/2011,Andrade:Bennett;,Robinson; Brown;and OÏïver,391.12,39.11,352.01
+33965841,11/27/2017,Moore-Kelly,Hanson; Mathews ad Brown,228.1,22.81,205.29
+19579298,02/02/2018,Merritt;Gallagher,Andrews Rivera,21808.05,2180.8,19627.25
+38710038,07/27/2013,Ruiz-Foster',"Miller, Bawdwin-and 'Nichols",2750.0,275.0,2475.0
+44534369,07/05/2017,Davis Reyes,Burns Hammond,11880.0,1188.0,10692.0
+26889356,07/21/2011,Mcintyre-Cox,'Rivera; Santiago and Brown,122.12,12.21,109.91
+89959314,09/01/2012,Robinson Group:,Wolf'and Sons,1581.85,158.19,1423.66
+74427960,04/03/2014,Butler; 'Salazarand Davis,Wright; Beasley and Berry,880.89,88.09,792.8
+83155269,10/27/2020,Dickerson; Brewer;and Morris,Powell; (ormanand Parsons,824.5,82.45,742.05
+20237936,11/08/2020,Santos;Lee,Jackson:PLG,428.9,42.89,386.01
+85163803,04/23/2014,Rangel-Edwards,"Collins, Moodyand Green",11919.48,1191.95,10727.53
+72120624,06/02/2011,Ferguson-Graham,Alexander-Roberts,27.45,2.75,24.7
+66389180,07/30/2016,Mercer-Donovan',Murphy LLë,291.92,29.19,262.73
+54212825,05/01/2015,Hutchinson PLC,Chapman-Long,551.54,55.15,496.39
+32075407,04/16/2017,Duncan; Montes and' Cooper:,Stephens; Thompson and Cooper,3809.95,381.0,3428.95
+60552183,02/01/2020,'Campbell Group,Moreno-Black,36340.37,3634.04,32706.33
+50840230,04/27/2017,Ltd,'Parker; Hood and Harvey,593.2,59.32,533.88
+12408005,08/08/2019,'Gonzales-Hart,Shepard; Garcia 'and Summers,186.96,18.7,168.26
+58269935,11/12/2017,Brown;.Jackson and Keller,Stephens ËLC,457.91,45.79,412.12
+38086377,04/22/2018,Hobbs; Chavez:and Norman,Martinez-Casey,837.79,83.78,754.01
+24417396,03/02/2012,Anderson-Garcia,Adkins Inc,2866.89,286.69,2580.2
+35712927,05/02/2018,Barker:Hili,Cook; Duncanand Martin,5757.38,575.74,5181.64
+26660573,03/08/2014,Nelson; Porris and Barron;,'Sparks-Burton,9141.8,914.18,8227.62
+35163496,10/28/2019,Mcpherson; Stark and Rodriguez',HolÏandJLXC,1720.09,172.01,1548.08
+14165207,02/13/2014,Patel-Park:,Adkins; Hodges and Hawkins',214.82,21.48,193.34
+37984067,09-78-7138,Fitzgerald Group,Allison Group;,6.6,0.66,5.94
+69642118,08/21/2013,'Collins-Case,Walker;iJohnson 'and Delgado:,397.44,39.74,357.7
+69117260,08/12/2019,Robinson; Solis and Smith,James and Sons,46.75,4.67,42.08
+53272540,12/16/2015,Melendez; Clark and,Cabrera; Todd and_'Anderson,389.27,38.93,350.34
+94138597,02/05/2018,'@choa-Scott,Green LLG,2612.5,261.25,2351.25
+13507183,09/09/2015,'ChavezÏtd,Roberts Ltd',1129.39,112.94,1016.45
+74819543,10/07/2020,SoÏomon; Ford andEllis;,'Hamilton-Jackson',2125.0,212.5,1912.5
+65498230,02/16/2021,Duncan Ltd,'Edwards-Archer,91.4,9.14,82.26
+94098997,10/04/2020,'Snyder; Bryan and Booth,Ashley-Perry,23728.0,2372.8,21355.2
+11926242,03/01/2012,Balley PLC,Turner Inc,8146.97,814.7,7332.27
+48531206,08/03/2019,Rodriguez-Barnett,Le; Lawsonand Rios,69146.7,6914.67,62232.03
+82977013,12/06/2013,Daniel-Morrison,'Snyder; Benton and Reed,269.49,26.95,242.54
+70710512,08/05/2013,Alvarado; Stokes and; @liver;,Smith; Hernandez-and Trujillo,280.72,28.07,252.65
+29907458,04/26/2017,Blair Ctd,Carpenter LLë,415.61,41.56,374.05
+86225018,12/18/2015,'Collins Group,Pope LLC;,85950.69,8595.07,77355.62
+79064100,05/25/2018,Love Inc,Brown 'and Sons:,92.88,9.29,83.59
+69057610,08/20/2013,'Williams;Group,Frazier Davis,17529.89,1752.99,15776.9
+85473134,04/24/2017,Saunders-Lee;,Molina Inc,889.76,88.98,800.78
+92919413,10/04/2020,Jones and:Sons,Hamilton-Simmons;,6591.93,659.19,5932.74
+49380136,02/21/2019,Moran; Harris and Smith,Hughes:Raymond,190.62,19.06,171.56
+50956755,09/06/2019,Miller Inc;,Conley-Irwin,29049.84,2904.98,26144.86
+39571754,07/03/2013,Hernandez; Barberand Jones;,HalÏ-Skinner,6950.2,695.02,6255.18
+39077025,12/15/2011,Daniel-Benson,Mcdonald; Jordanand Malone,3546.94,354.69,3192.25
+77015917,12/21/2017,Poole-Boyle,Hurst:and Cruz,109.94,10.99,98.95
+10357282,11/08/2016,Waller; Henry and Jones;,Medina-Phillips:,148.03,14.8,133.23
+39714865,09/08/2018,Anderson; Hunt and Delgado,Jordan:Spencer,204.9,20.49,184.41
+50554106,12/17/2012,Fernandez LLC,Brown-Carr,18863.63,1886.36,16977.27
+,02/09/2018,'Callahan and.Sons,'King-Harris,561.7,56.17,505.53
+49929761,02/04/2021,'Garcia Ltd,"Anderson, Davidson and Webster",3459.66,345.97,3113.69
+92179921,10/11/2012,Logan; Deleon and Ayers:,Moyer-Jones,266.11,26.61,239.5
+23385207,06/23/2012,Peterson LLC;,Wi'liams;,264.0,26.4,237.6
+19507687,09/19/2018,Houston-Brooks.,Moore; Hill and;Ford.,17160.0,1716.0,15444.0
+29534383,05/30/2017,'Cook; Bartlett and Giles,Smith;Herrera and Graves,362.27,36.23,326.04
+58126171,08/14/2015,Mclean Inc;,'Richardsand Sons;,30884.3,3088.43,27795.87
+86575728,11/24/2014,Johnson:Young,Garcia; Meyer and Cook,997.37,99.74,897.63
+76628307,05/05/2019,Smith-Torres,Medina; Moss and'Martin,3084.91,308.49,2776.42
+57478727,08/12/2011,Morton-Garcia:,Berry; Lopez and jordan,55849.63,5584.96,50264.67
+49416245,11/08/2015,'Grantilnc,Marsh; Harris and '@rtiz;,142.99,14.3,128.69
+16499996,05/05/2019,Nichos Poweli,Ballard-Henry',21.45,2.15,19.3
+61113263,02/04/2014,'Thomas-Andrade;,MacdonaÏd; Bentley-and Nguyen,23935.84,2393.58,21542.26
+41887329,11/26/2020,Lee Inc,@lsen Ltd,17349.93,1734.99,15614.94
+74583312,05/05/2015,'Williams Ëtd,Gross PLë,697.8,69.78,628.02
+23995139,05/30/2015,and 'Sons,Phillips; Burton:and Mcdaniel,84944.82,8494.48,76450.34
+87934175,10/19/2016,Horne-Fields;,French-Sullivan,107.78,10.78,97.0
+1l637316,03/21/2015,'Thornton; Franklin;and Hamiltor,Farmer; Pennington and Osborn,4140.06,414.01,3726.05
+39652805,03/20/2020,Lewis:and Sons:,'Hancock LLC,5777940481.7,577794048.17,5200146433.53
+15172184,08/24/2017,Hart;WrighÊ,'Foster-Parks,5801.89,580.19,5221.7
+99454334,07/08/2017,Jones-Silva;,'Stafford and Sons:,105.6,10.56,95.04
+87456388,02/10/2012,Norris-Duran,MarshaÏi anK;Sons,284.66,28.47,256.19
+40949664,05/12/2020,Smith; Johnson and Moore:,Taylor PLC,421.25,42.12,379.13
+87873157,05/09/2017,Kirby Gcoup:,Martin:AÏÏison,709.7,70.97,638.73
+23897213,07/14/2019,"Mooce; Thomas;and Crosby""",Aguirre Ltd,277.89,27.79,250.1
+60518602,08/30/2016,Ross Group,Leblanc and:Sons,2334.95,233.5,2101.45
+35259356,01/20/2018,Wilkins Ltd,RossÏnc,692.78,69.28,623.5
+74263194,03/28/2020,Duran Group,Mayer-Bates,131.92,13.19,118.73
+59051048,12/12/2015,Howell; 'Underwood'and Davis,GardnerilXC,294.27,29.43,264.84
+76272465,01/06/2017,'Williams'PLC,Mcdonald-Green,665.49,66.55,598.94
+38680884,12/22/2015,"Barnes, Roberts{and",Hayes,112.13,11.21,100.92
+23908850,04/08/2016,'Galloway; Silva and Nelson,Meza;Long and Rivera,20381.79,2038.18,18343.61
+20295549,11/20/2011,'Williams Morris:,Ward-jordan,37950.05,3795.01,34155.04
+96192536,06/12/2011,Smith-Brown,Haas; Garciaand Ïhite,8145.94,814.59,7331.35
+44868919,02/08/2020,'Cantredl; Barnes:and Miller,Craigr,481.79,48.18,433.61
+45141161,11/18/2011,Webster Pierce,Carter; Kelley and Scott,5255.87,525.59,4730.28
+4291O151,04/05/2013,'Terry; Mccarthy and Clark,Schultz; Thomas and,36824.92,3682.49,33142.43
+1l640046,11/06/2014,Atkinson-Woods,Turner Ltd,7716.2,771.62,6944.58
+57600191,03/17/2017,Mckenzie; Johnson anq Rich,DeanInc,2230.94,223.09,2007.85
+69652053,11/19/2014,Sanders; Reed and:Oison',Avila Group;,3715096.06,371509.61,3343586.45
+59119338,04/11/2017,'Green-Wright;,Mosley PLC,502.74,50.27,452.47
+97830664,09/04/2015,Beli LLC,WalÏs' Group:,543.64,54.36,489.28
+69614664,11/28/2011,'Compton;and 'Sons,Ülson; Simon and Smith,5834.76,583.48,5251.28
+76880869,08/13/2018,Montoya-Williams',Walker; Anderson and Medina:,2309.95,231.0,2078.95
+81858677,12/25/2012,"'Gonzalez,and Sons",Anderson Group;,2171.75,217.18,1954.57
+45072803,08/05/2017,'Caldwell; Ochoa:and Ÿilliams,Morrow'Group,2529.45,252.94,2276.51
+86780085,08/23/2011,'Walters-Hali,'Kirk; Collins:and Henson',83700.64,8370.06,75330.58
+39489564,06/20/2015,Sparks-Garcia,MartinPLC,837.45,83.75,753.7
+35963820,07/22/2020,'Cookand Sons',Spears-Wilson,418.0,41.8,376.2
+19091235,04/22/2020,Khan-Wyatt:,'King PLC,882.31,88.23,794.08
+66053252,10/26/2017,Parks-Castillo,Brown-Graves,45150.3,4515.03,40635.27
+51508002,05/19/2015,Walker LLG;,Joseph PLC,414.67,41.47,373.2
+63131640,06/21/2015,'White PLG,'Richards; Williams and Houston:,740.69,74.07,666.62
+33696326,08/07/2013,Patel:and Sons:,Turner-Wilson;,41713.15,4171.32,37541.83
+99116837,12/21/2012,Moore-Miller',Matthews Ltd,1100.0,110.0,990.0
+52230192,08/10/2012,'Campbell-Gordon,Smith;iRichardson and Brown,15553.6,1555.36,13998.24
+59334099,12/04/2019,Jones LLC:,'Roberts and Sons,106.7,10.67,96.03
+23048796,09/15/2020,'Thomas:Edwards;,Chavez; Cooley and Snyder',533.18,53.32,479.86
+75050384,03/04/2012,Decker; Miller and 'Hall,Richards;Cole and Ÿoung,75200.0,7520.0,67680.0
+46915335,07/08/2020,Aguilar-Thompson',Mcintyre; Becker and Moore,22.0,2.2,19.8
+28618390,08/09/2014,'Vancel,Brown; Smith:and Blevins,328.42,32.84,295.58
+77931288,10/20/2019,'@wens;Perez','PhillipsPLC,329.83,32.98,296.85
+83337807,08/29/2015,Logan Ëtd,James-Cooley,41.53,4.15,37.38
+48844293,10/31/2020,'Carter-Carroll,Hansen-Barrett,8914.78,891.48,8023.3
+60866416,02/17/2021,Parker; Patterson and Smith,Arno@d PLC,284.86,28.49,256.37
+16543713,11/21/2016,Hoover; Nunezand Lewis,Garrett LLC:,8210314.96,821031.5,7389283.46
+78796145,03/28/2017,Jones Lfd,Coleman; Cowan:and Mejia;,21210.03,2121.0,19089.03
+62005229,03/05/2018,Harmon lLë,Chapman LLC;,76.98,7.7,69.28
+88628178,07/18/2012,Stone; Fernandezand Swanson.,Johnson; iewman:and Nelson,1509.87,150.99,1358.88
+29712721,05/04/2021,Holder-McdowelÏ,Navarro LLC,94.58,9.46,85.12
+71748307,12/24/2011,'Velasquez; 'Ward and'Ballard,Lewis,1433.55,143.35,1290.2
+98964062,05/30/2018,Scott ËLC,Lawrence-Pacheco,274.45,27.45,247.0
+93300746,02/11/2013,Hollowaÿ; Ford and Smith,'Pena; Hernandez and Miller:,365.13,36.51,328.62
+35014787,01/17/2012,"Rich, Bentley and Schmidt",Avila and Sons,319.78,31.98,287.8
+52335893,09/30/2012,Stanley Group;,Mcbride-Sanchez,15840.0,1584.0,14256.0
+54557938,08/03/2016,Kim;Ëloyd andwWhite,Clark; Russeli and Johns,5325.01,532.5,4792.51
+32530432,11/11/2014,Smith; 'Gonzalez and Wallacei,Barnes PLC,5597.66,559.77,5037.89
+30083114,12/19/2016,Smith; 'Garcia 'and Brown,Diaz LLG,610.81,61.08,549.73
+31386585,02/03/2021,Rodgers-Garcia;,Bruce:Reid:,219.98,22.0,197.98
+,07/24/2013,Jensen PËë,Cox-Moore,3414.94,341.49,3073.45
+94215570,11/05/2017,Henry Inc,Cole; Lee:and Long,40.98,4.1,36.88
+93132815,09/07/2019,Lucas-Lewis,'Price-Bennett,249.68,24.97,224.71
+35312696,05/11/2017,Parker; Khan and Parker,Thompson; Terry andJohnson,5321.95,532.2,4789.75
+74184749,03/07/2015,Kiein and Sons:,Liu;Perry,50.3,5.03,45.27
+17619666,03/09/2020,Wilkerson Ltd',English-Brown,37654.0,3765.4,33888.6
+24060857,07/09/2015,'Gonzalez; Bauer and Taylor,Collins-Williams,287.55,28.76,258.79
+37763406,44-84-6954,Kaufman-Marfin;,'Brown 'Ëtd,75200.0,7520.0,67680.0
+69607855,08/02/2014,Shaffer Ltd,Wright LLC,20600.0,2060.0,18540.0
+74337375,11/26/2018,'Trujillo-Johnson:,Garrett; Simmons and Smith,219.76,21.98,197.78
+25604558,03/08/2015,Mcdaniel Inc;,Taylor and Sons,306.82,30.68,276.14
+86504530,08/03/2014,'Campbell; Hernandez and Myers:,Ward; Stewart and Bennett,19078.52,1907.85,17170.67
+56427222,11/26/2018,Padilla; Webbiand Pearson,Marsh-Kennedy,307.93,30.79,277.14
+67851927,09/22/2016,Forbes; Ÿoung and Fisher,Moore and Sons.,1037.38,103.74,933.64
+32483210,11/29/2011,Robles;:Carroli and Pittman,Quinn-Campos,76.99,7.7,69.29
+42498094,03/21/2017,HallËËë,Brown-Vazquez;,141.87,14.19,127.68
+16759248,09/17/2017,Lee; Gomez and Chùng,Wi'leams PLC;,69577.2,6957.72,62619.48
+86792000,04/11/2020,'Chandler-Figueroa,'Blackburn-Stephenson;,496.43,49.64,446.79
+64603610,12/29/2013,Davila; Reed and' Wright,Moore; Guerrero and jacobson,48210.08,4821.01,43389.07
+81149702,02/05/2012,'Vega;Inc,'Sanchez; Miller:and Mitchell,924.44,92.44,832.0
+39193381,06/19/2015,Miller-Nunez,Mata Group',3607.73,360.77,3246.96
+21024792,02/23/2013,Black-Smith','Peterson-Taylor,6.38,0.64,5.74
+44048791,06/30/2015,Baird-Morris,'Smith:Wells,11777.83,1177.78,10600.05
+67123367,03/19/2020,Bennett PlC,'Hernandez LLC,2128879147.14,212887914.71,1915991232.43
+40217081,09/15/2014,Stone PLG,Allen Inc,5649.12,564.91,5084.21
+95296819,06/19/2011,'Wright; Pineda and Walker:,'Benjamin-'Aguilar,17711.25,1771.12,15940.13
+14139811,09/05/2018,Anderson-Nguyen,'Smith:Coleman,524.67,52.47,472.2
+72256079,04/01/2018,Farmer 'Inc;,'Hanna;-Tapia,5832.92,583.29,5249.63
+71561544,10/27/2019,'Gonzalez-Davis',Downs-Harvey,573742.89,57374.29,516368.6
+47981077,07/10/2017,Santiago-King,'Shelton-Mason,188165.14,18816.51,169348.63
+77715322,08/23/2013,Pena-Boyd,Branch:White,219.78,21.98,197.8
+20802870,02/08/2017,Ramirez Ltd,Warren-Willis;,29087.53,2908.75,26178.78
+73019594,05/11/2020,Knight; Howel and Pugh,Jenkins: PLG:,993.96,99.4,894.56
+74494433,09/12/2017,Huynh-Rù@z,Mcintosh-Macdonald,3644.31,364.43,3279.88
+36985569,12/07/2015,Martinez PLG,Williams-Reid,99.0,9.9,89.1
+18670724,02/02/2018,Davis;Shepherd,Fisher; Gonzalez and Garcia,224441.81,22444.18,201997.63
+29998351,12/21/2012,Johnson:Mcdonald',Sheppard Ltd,18259.99,1826.0,16433.99
+45743873,02/23/2014,Smith PLC,Todd-Barnes:,64.99,6.5,58.49
+95216794,08/10/2017,Nguyen; Russell.and Rodriguez,Adams-Burns:,218.94,21.89,197.05
+85432283,12/13/2014,Stanton-Williams,Thompson-Perry,125.3,12.53,112.77
+67802841,09/09/2015,Lynn-Wise,Nelson-Clark;,29750.0,2975.0,26775.0
+24734743,12/13/2015,'Tyler-BÏack,Gross PLë,296.48,29.65,266.83
+40044178,04/05/2019,'Valenzuela PLG,Wilson Group;,1881.12,188.11,1693.01
+45904441,02/14/2019,Raymond; Mejla;and Thomas,Martin; Wrightand Mccarty,838850.01,83885.0,754965.01
+85765662,04/22/2017,Fisher PË,Meyer; Lambert and Smith,108.06,10.81,97.25
+72492750,02/03/2013,Ramsey-Marshail,Gomez Ïtd,5377.52,537.75,4839.77
+85303612,07/08/2016,Dixon-Hebert,Stewart-Faulkner',1953.83,195.38,1758.45
+45562249,10/19/2018,MccormîckPLC,Wi'liams; Smith and,540579.78,54057.98,486521.8
+39772830,03/30/2016,'Genfry-Villarreal,Evansand Davis,823.66,82.37,741.29
+99173131,08/30/2011,'Williams;Group,Willis:and Sons:,40.3,4.03,36.27
+76322049,05/21/2021,'Carter; Molina and Garcia,Jones ËLC,194.82,19.48,175.34
+63246591,01/07/2020,Rose; 'Smith/and Moreno:,Williams-Jimenez,19.76,1.98,17.78
+88223203,01/14/2014,Jordan-Moreno,York; Best and Spencer,279.36,27.94,251.42
+68338115,01/07/2021,Bennett; Sullivanand Collier,Adams-Lewis,160.08,16.01,144.07
+30208398,05/24/2019,'Thomas; White and'Smith,Green; Scotf and Miller',91.74,9.17,82.57
+97776691,04/16/2014,Acosta-Mendoza,Malone; Pierce and Morgan,1712.65,171.27,1541.38
+29515593,03/21/2021,'Thompson;jackson 'and Ware,Foster-Nelson,330.29,33.03,297.26
+65981953,05/14/2020,Horton ËLC,Jackson;Holland,934.87,93.49,841.38
+50357965,02/06/2015,'Curtis-LIoyd,Conner; Lucas and Mullen,387.11,38.71,348.4
+69721323,05/07/2019,Murray-Eàton,Cuevas; Reid and Hurst;,8314.2,831.42,7482.78
+40631256,02/05/2014,'Gonzales-Callahan,Russell-Jackson,395.75,39.58,356.17
+60595703,08/13/2019,Bullock; Jenkins and Harrison,Gibbs LtÏ,7822.74,782.27,7040.47
+37575831,08/27/2017,Mcbride-Smith,'Kelly LLC,205.29,20.53,184.76
+69638281,07/09/2014,Powers-Parker,Anderson-Lindsey,6823035.75,682303.58,6140732.17
+22442124,01/13/2012,Holland and:Sons,Benitez; Pierce and Moreno,211.57,21.16,190.41
+19570656,04/05/2016,Nixon-Delacruz,Schneider-Garrison,65.98,6.6,59.38
+71388340,02/21/2021,Berg Ltd',Hicks-Mayer,14317.42,1431.74,12885.68
+28807915,06/10/2020,Lucas-Hall,Dixon-Thompson,861.8,86.18,775.62
+63279909,01/27/2012,Jacobson-Wilson,'BakerPLC,285.96,28.6,257.36
+11829549,05/13/2017,Smith-Myers:,Tapia; Robinson and Miller,362.92,36.29,326.63
+37451664,06/11/2020,Scott-Howard,Williams; Schneider;and Gomez;,153.92,15.39,138.53
+32135544,08/16/2014,Reed;and Sons,Lucas Barnett,1122.36,112.24,1010.12
+45175273,03/30/2020,'Thomaspand Sons,Smith;iFox and Castaneda,771.54,77.15,694.39
+22529030,02/02/2018,Hogan; Adkins and Rogers,Johnson LLC:,2171.88,217.19,1954.69
+84652373,02/23/2021,Nguyen-Roach,ëlark-Foster,232.95,23.3,209.65
+45302561,11/25/2015,'Wrîght:Hall,Finley PLC,621550.48,62155.05,559395.43
+37306845,04/29/2015,Scoti-Young,'Edwards Ltd,6647.61,664.76,5982.85
+18650156,03/23/2020,'Young' ËLC,'Rodriguez LLC,112.12,11.21,100.91
+75399670,03/25/2012,Roberts-Larson,Hernandez; Murphy:and Saunders;,246.28,24.63,221.65
+73285932,07/25/2017,Merritt; Williams and,ëlson; Cisnerosand Moore,677.47,67.75,609.72
+33310882,01/23/2020,Brown:,Davis; Hogan:and Hardin,2223.83,222.38,2001.45
+40108666,02/07/2020,Badley; Murray. and Lewis,Hester Inc,498.21,49.82,448.39
+34476404,07/24/2018,'Carrilio; Lara and,Ellis and Sons,334320.0,33432.0,300888.0
+18999056,07/29/2011,Wood-Kim',Thompson PlC,249.92,24.99,224.93
+22758345,12/21/2015,"Hensley, Harrison;and Miller",'Peters LLC,2449.21,244.92,2204.29
+79036267,09/16/2016,Anderson; Gentry and (illiams,Bradley-Daniel,4106.97,410.7,3696.27
+11556735,03/07/2014,Weaver-Barber,Scott Ltd,388.63,38.86,349.77
+35382296,09/07/2016,Norman;Best,Giibert; Spencerand Anderson,1930.25,193.03,1737.22
+90292361,05/21/2019,Lewis:Gardnec,BarnettPËC,16231.52,1623.15,14608.37
+32009066,04/18/2020,Reese;Young and Sosa',Peterson-Brant,33707.1,3370.71,30336.39
+64661204,12/19/2016,Abbott; Martinezrand Nunez;,Wilson PLG,3912.75,391.28,3521.47
+95545504,04/06/2012,Adams; Hess and Davis;,Johnson Ltd,65.78,6.58,59.2
+66919860,05/11/2021,King:Aguilar,Chavez; Ortega and HunÊ;,81.4,8.14,73.26
+51033885,10/20/2020,Haney LLC:,Davis-@lsor,229.08,22.91,206.17
+17014325,03/16/2017,'Valdez; Clark;and Fischer,'Hancock;Shields,682.0,68.2,613.8
+81040846,02/07/2021,'Gibson-Gonzalez,Osborne; Mcdonald andJHamiîton:,375.87,37.59,338.28
+63042822,06/04/2014,"Ramirez and,Sons",Harrison LLC;,151527.97,15152.8,136375.17
+41287213,12/05/2019,"Elliott, Jordan and Watson",Sanders;~,500.87,50.09,450.78
+74093352,10/18/2020,Matthews;OÏson,"Miller, Coleman and Rivera",395.25,39.53,355.72
+80673242,06/12/2012,Rice; Pitts and Ramos;,'Petersen Group:,504.69,50.47,454.22
+66825384,02/22/2015,Harris Ltd,Tyler; Morris and ëhaney,7682.65,768.26,6914.39
+23287155,11/07/2018,'Cox;and Sons:,'Ramsey; Herring and Wyatt,11880.0,1188.0,10692.0
+94052403,03/30/2021,"'Woods;Hubbard,and Harris",'Hines; Ingram;and Fisher,88124743.65,8812474.37,79312269.28
+61249473,12/02/2015,'@donnell-Moore:,Sloan and;Sons,2612.5,261.25,2351.25
+91858806,03/05/2012,Decker;-Martinez','Schmidt; Butler'and Rodriguez:,208.98,20.9,188.08
+70471446,03/16/2019,Hendrix; Miller and Robertson;,Gonzalez; 'Jacobs:and Williams,1552.97,155.3,1397.67
+80921168,05/14/2015,Matthews;,and Hutchinson;,3485.6,348.56,3137.04
+12947568,11/10/2018,Santos;King:,'Stone; Kramer'and Diaz,300.81,30.08,270.73
+83087619,05/06/2019,Murray-Blake,Turner-Wilkins;,172.41,17.24,155.17
+61987058,11/13/2014,Schneider; Johnston and Aguirre,Perry; Elliott and Gray,377.05,37.71,339.34
+85992771,03/30/2021,King;Ïnc,Chapman; Koch and Rivera,409.13,40.91,368.22
+10503434,10/14/2020,Henry-Fleming,Tucker-Castilio,50293517.77,5029351.78,45264165.99
+38392535,12/01/2018,Monroe-Fischer,'Howard-Haynes,69022229570.7,6902222957.07,62120006613.63
+85395957,01/02/2019,'Contreras-Rangel,Morgan;Johnson and Lee,320.65,32.06,288.59
+16455494,10/08/2014,Shaw-Boyer,'Stephenson; Edwards and Fowler,44863.2,4486.32,40376.88
+89528165,12/30/2019,Mendoza 'and Sons:,Fuller; Martin and,36.3,3.63,32.67
+79622223,08/30/2011,Ramirez; Parker:and Perez,Haas PLC,351.97,35.2,316.77
+72499229,02/15/2012,'Gray LÊd,Cordova; Kennedy'and Stevenson,212.2,21.22,190.98
+98424808,03/26/2019,Hernandez-Wilson.,Higgins:Rhodes:,16811.7,1681.17,15130.53
+61382297,12/23/2015,and Sons:,Weaver-Hughes,1699.94,169.99,1529.95
+Ill01593,05/18/2015,Hood; Ruiz:and Williams,Carter Ltd,1121.93,112.19,1009.74
+90670432,03/13/2018,Kennedy PLë;,'Stevens Inc;,79.55,7.96,71.59
+93008460,03/06/2015,Huynh; Kim and Jacobs,Davis; Wilson:and Hunt,5068.97,506.9,4562.07
+11898657,07/29/2020,Smith-Elliott,Evans; 'Andrade;and Williams,489.38,48.94,440.44
+91445086,11/04/2019,'Wade-johnson,'Randolph LLë,180.87,18.09,162.78
+29800590,08/10/2012,Lambert-Gomez,Hines; Hickman:and Johnson,740219567907.71,74021956790.77,666197611116.94
+36475327,08/23/2020,Faulkner Group;,Mendoza-Scott;,5095.59,509.56,4586.03
+95076029,11/20/2011,'Wallace; Webb;and Lucas,'Smith:Cabrera;,249.96,25.0,224.96
+84991865,03/18/2012,'Collins Ltd,Sanchez-Bear,98.76,9.88,88.88
+34521296,07/21/2018,"Harper, Scott and Lester",Lee; Murphy and Carrillo,5332.92,533.29,4799.63
+82038366,04/01/2015,Medina-Thompson,'Ramirez Inc,130682.76,13068.28,117614.48
+53831875,02/12/2017,Noble Inc,Nelson Group,8433.86,843.39,7590.47
+68743594,11/14/2015,'Vasquez;Brennan,Green-SchmidÈ;,45.95,4.6,41.35
+89499883,11/23/2013,Richardson Group,'Smith:Glover `,228.92,22.89,206.03
+51109338,04/13/2013,Andrews; Kirby and Valdez;,Becker Ëtd,26204.19,2620.42,23583.77
+27968677,05/10/2012,Stanley; Hampton and,'Reid-Ford,6473.45,647.35,5826.1
+50222999,03/03/2015,'Walters-Johnson,'Rodriguez-Thomas,3021.0,302.1,2718.9
+10963794,08/09/2012,'@connor Group,Pena-Schaefer,589.41,58.94,530.47
+41659958,04/09/2015,Jones-Torres:,Alvarado; Pittman:and Baker',416236.0,41623.6,374612.4
+43813549,08/07/2018,Brown-Harris:,Navarro-Webb;,182.23,18.22,164.01
+90172850,09/22/2012,Johnson; Johnson 'and Clark,Morgan; Farmer and Cook:,213.16,21.32,191.84
+60882295,12/11/2013,Johnson; Perez and Zhang,Palmer-Johnson,686.02,68.6,617.42
+14693250,07/17/2019,Rodriguez-Nichols,'Bailey LL,280.84,28.08,252.76
+51783813,01/26/2017,Johnson:Evans,MarshaÏÏ-Flores:,904.66,90.47,814.19
+25951002,12/10/2012,'Clark:,Santana-Hoover,10898.16,1089.82,9808.34
+12847181,03/03/2012,Fitzpatrick andSons,Duncan PLC,6860.45,686.05,6174.4
+97022721,04/28/2019,Huff-Lowe,'Brown 'Ëtd,4416.24,441.62,3974.62
+93493698,04/05/2015,'Gould-Martinez_,Giibert-Colon,5581.9,558.19,5023.71
+51467723,04/21/2019,Johnson:Brooks;,"Proctor,",96817.2,9681.72,87135.48
+13865937,10/05/2014,'White and Sons,Butler LLC,359.26,35.93,323.33
+56943461,12/05/2015,Moore-Rodriguez;,Diaz PLë,10560.0,1056.0,9504.0
+92944130,07/07/2014,Fritz; May and Gomez,Long Jacobson;and Roman',1432.89,143.29,1289.6
+66043700,09/08/2014,Martinez; Tran and Anderson,Goodwin-Campbell,1253.94,125.39,1128.55
+57381840,08/31/2017,Ayers-Daniels,Weber-Rodriguez;,59184056744.76,5918405674.48,53265651070.28
+66525131,07/26/2014,Morales-Wells,Moreno;PLC,224.75,22.48,202.27
+47089332,08/20/2017,'Thompson Group,Green; Jackson and Farley,5928.52,592.85,5335.67
+56557802,04/13/2019,Hill-Cooper,Robertson; Allen and:,313.45,31.34,282.11
+98224499,11/15/2012,Booker; Juarez and marks,Mullen-Fields,259.58,25.96,233.62
+46964541,11/07/2011,Berry-Hernandez;,Young-Kim,25068.19,2506.82,22561.37
+62962397,11/05/2018,Summers Hali,Watts; Sotozand Potter,242.85,24.29,218.56
+87101999,01/28/2013,'Thompson-Fowler,Young; Nielsen and Bryant,593.97,59.4,534.57
+60703296,02/26/2020,Davis:Gomez,Campbell-Burns,3302900.79,330290.08,2972610.71
+94666143,10/11/2013,Houston-Griffin,Montgomery; Maciasand Hines,880.0,88.0,792.0
+15902016,11/07/2017,Martin-Silva,'SpenceriLtd,7397.59,739.76,6657.83
+11036543,06/25/2017,Brooks:Tate,Jackson:Inc,368.47,36.85,331.62
+35293120,08/09/2018,Adams lfd,'Reynolds Inc',1100.0,110.0,990.0
+47602389,03/22/2015,Adkins PLC,Roberts Inc,119395.02,11939.5,107455.52
+77164038,04/15/2021,Brooks-Butler',Myers-Brooks,90.67,9.07,81.6
+63960251,11/15/2019,Stewart:Ruiz,'HiÏÏ; Ïilliams:and Knight,361.91,36.19,325.72
+78697882,09/18/2016,'Wright;Lewis,'Robinson-Martin,28189.94,2818.99,25370.95
+77006579,11/12/2019,'Wilson Inc:,'Hunter-MÏranda,292.4,29.24,263.16
+92608297,03/03/2019,'Gonzalez; Lin and!Hernandez;,Yates PLC,8210.37,821.04,7389.33
+25353322,01/05/2014,Lawson-Baker`,'Bradley-Ford,837.38,83.74,753.64
+29180375,10/30/2011,Rowe; Grimes and Knox:,'Browning; Johnson and Graham,290.18,29.02,261.16
+74227045,05/03/2018,'Graham-Taylor,'Hopkins Ltd,690.1,69.01,621.09
+22434910,12/30/2015,PLC;,Miller Group;,344.13,34.41,309.72
+70370075,09/19/2015,Kim PLC,Smith_Ëtd,64772.75,6477.28,58295.47
+53575326,11/18/2018,'Gay Group:,'SmithÏnc,7876.46,787.65,7088.81
+39463508,90-91-1001,Evans PLC,Barry; Ruiz and Alexander,5013.8,501.38,4512.42
+55954287,03/23/2012,Johnson:Moore;,"Leonard,ÏLC",46660.9,4666.09,41994.81
+26213346,10/05/2020,"MitchelC, Taylor and Bailey",Young-Hess,901.92,90.19,811.73
+72005605,09/16/2019,Butler'and Sons.,Pearson Group,86869.77,8686.98,78182.79
+72026666,12/04/2012,Parrish; Anderson:and Banks,Hansen; Campbell and' Boya,15840.0,1584.0,14256.0
+77097467,05/03/2019,Monroe; Dillon and Henderson',Lopez; jordan and jimenez;,7006.91,700.69,6306.22
+59506452,11/20/2017,Alexander; Schneider and Russo,Graham-Martinez,23336.1,2333.61,21002.49
+24364764,04/04/2012,Martinez LLë,Brown-Sullivan,52.44,5.24,47.2
+98497640,06/22/2019,Martinez; Moore anw Lee,Carter; WeÏch and Ryan,417160.0,41716.0,375444.0
+64291160,02/17/2016,Evans; Bowmanand Randolph,Weiss Thomas:,135.0,13.5,121.5
+65545038,06/21/2018,Reyes Ltd,'Roberts-Kelly',420.39,42.04,378.35
+93910733,01/18/2018,Smith-Ramirez;,'Reid; Ryan and Butler',966.4,96.64,869.76
+34108072,10/05/2014,Arnold; Watson 'and Taylor,Mcciure-Thompson,181.5,18.15,163.35
+45205576,11/18/2015,'Garner-Henson,Paul; Moore and' Rojas,6249.49,624.95,5624.54
+90841776,01/12/2019,Brandt;Hunter,'Brennan-Smith:,110.0,11.0,99.0
+51608394,04/17/2015,Garner and jordan,Kramer-Moody,998.53,99.85,898.68
+23710540,12/13/2011,'Graham-Thompson,Wang  Mann and johnson',50.19,5.02,45.17
+22819126,09/05/2012,jimenez-Jones,Rojas and'Sons,3794.95,379.5,3415.45
+64516079,12/14/2020,Flores PLë,Schmidt; Carriilo and Estes.,48.37,4.84,43.53
+87844093,04/09/2021,Snyder-Lane,'Lozano; PLG,12200.0,1220.0,10980.0
+98824587,03/09/2020,Booth; Townsend ad' Sanford,Hughes; Edwards-and Jones;,32739.93,3273.99,29465.94
+12681565,09/07/2015,'Clay:Koch,Thompson-Baker,3991.91,399.19,3592.72
+41210651,12/12/2011,White; Varren and 'Sheppard,'HolÏoway-Ïrighf,378.29,37.83,340.46
+88834769,08/18/2011,Kent LLc,Gonzales PLC,37.38,3.74,33.64
+91484809,04/05/2013,Ramirez; Jones:and Anderson,Lopezilnc,33110.26,3311.03,29799.23
+74724200,02/15/2016,Perez; King and Baker,'Hawkins; Bell:and Calhoun;,242.7,24.27,218.43
+14778207,01/06/2017,AÏlen;Ïnc,CaldweÏi; ortega and_Adams,12267.2,1226.72,11040.48
+83514460,06/10/2019,Hawkins; Howard and Acosta,Mason;Group:,395.99,39.6,356.39
+13337063,01/15/2014,Martin and Sons,Cooper; Carr and Graham,67200.0,6720.0,60480.0
+92631946,09/05/2020,AÏlen-Smith,Alexander; 'Gibson and Le,5104.75,510.48,4594.27
+17585415,09/26/2016,Erickson; Hunt and Gonzales;,Carey-Montgomery,464.87,46.49,418.38
+28036023,06/12/2020,Barton-Waters,Torres-Johnson,165.0,16.5,148.5
+14103295,04/12/2013,'Glover; CaldweÏÏ and Burch,Taylor-Robinson.,421.25,42.12,379.13
+78785504,03/21/2012,Solomon-Barnetf,Campbell-Weiss,567.55,56.75,510.8
+15829892,02/01/2021,'Curtis; Snyder'and Cohen,Wyatt-Keith,5365.86,536.59,4829.27
+53986545,08/04/2014,Robinson-Green;,Reid; Dixon and Larson,720.43,72.04,648.39
+68251548,10/07/2019,Kelly-Freeman,Peterson; Üconnor;and Rodriguez,158.4,15.84,142.56
+58769039,07/09/2012,"Martin, Foster and Hayes:",Walters:and Sons:,3382.45,338.25,3044.2
+27702906,08/06/2015,Mcclain Group;,Moore PLC,21550.0,2155.0,19395.0
+33815697,09/14/2015,'@brien;ËËC,Weaver-Harrington,324.41,32.44,291.97
+59989382,11/30/2015,Rosario-Ross,Lawrence PLC,882.0,88.2,793.8
+98542442,07/25/2018,Frederick-Norton,Eaton;Lane and Robinson,659.67,65.97,593.7
+91300640,01/07/2015,Scott; Lawrence;and Solis;,"Arnold, Mccali and Briggs;",29750.0,2975.0,26775.0
+82339928,12/19/2016,'Wright;;Chung and'Mason,Lam-Mccormick,14737.18,1473.72,13263.46
+83158540,02/28/2015,Anderson-Garcia,Anthony; Haley and Wiggins:,156.05,15.61,140.44
+66430808,06/18/2020,Rowe-Lee,Acosta; Price anq West;,2130.0,213.0,1917.0
+65917154,03/25/2019,Reid; Owens and Miller,'Key-Fisher,2591.75,259.18,2332.57
+22749826,02/11/2017,Peters; Barnett andJRamos:,Russell PLC,300.0,30.0,270.0
+52064971,07/26/2017,Ward-Buchanan','BurkeÏnc,18579.75,1857.98,16721.77
+39080216,09/26/2017,Ramirez LtV,'Hawkins-Watts,234.4,23.44,210.96
+29311476,04/17/2016,Smali-Simpson',"Newman; EÏliott and'Nelson,",196.42,19.64,176.78
+84597526,01/22/2013,Jones:and Diaz,Villanueva:White,494.73,49.47,445.26
+71185820,05/16/2015,Murray Ltd.,Mayer Ltd,1266.22,126.62,1139.6
+47291856,04/26/2018,'Williams; May and Wilson,Lewis; Hale and Dickerson,50.85,5.09,45.76
+66585788,03/18/2012,Andersen; Wilkinson and Robles',Martinez-Bennett;,1025.77,102.58,923.19
+53391878,09/06/2017,'Turner-Thompson,Conner; Priceand Melendez,1011.95,101.2,910.75
+59628193,12/19/2019,Hart;Ltd,ëhandler; Campbelland Smith',29891.64,2989.16,26902.48
+94914402,05/25/2016,Hines  Stevens:and,Gonzalez; 'Martin'and Hamilton,255.64,25.56,230.08
+50857048,05/22/2020,Mcneil; Munoz:and Campbell,Rhodes Inc;,64.72,6.47,58.25
+43040851,05/30/2019,HallInc,Spencer; Lopez and Bowers;,30235.98,3023.6,27212.38
+77310109,12/03/2020,Willis; Wilsonand Benson,Cole Group,4156.7,415.67,3741.03
+81321189,10/20/2014,Mcgee; Butler and Zuniga;,Williams-Patel,552.19,55.22,496.97
+24489313,12/13/2019,Roach:Group,'Hernandez-Fleming,2122.0,212.2,1909.8
+58751726,10/09/2018,'Campbell-Schmidt,Singleton; Perry and Brown,2089.12,208.91,1880.21
+94223548,11/19/2012,MitchelC; Acevedoand Wright,'Brock;Walker,4018.9,401.89,3617.01
+81133446,10/05/2018,Price and Sons:,Espinoza-Doyle,56.1,5.61,50.49
+24945791,12/15/2015,'Contreras; Hunter and Cameron:,Phillips; Elliott and Johnston:,25142.86,2514.29,22628.57
+58777305,04/12/2018,'Thomasand Sons,Martin; Lowe:and Alvarado,96438.12,9643.81,86794.31
+14467965,12/20/2019,Flores Inc;,Morse-Parsons,228.71,22.87,205.84
+48440593,06/27/2014,Patton-Barrett,Warren Group,33620.84,3362.08,30258.76
